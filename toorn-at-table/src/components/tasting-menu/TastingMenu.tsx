@@ -47,7 +47,7 @@ export function TastingMenu() {
             <motion.div key={index} className={styles.photoFrame}
               initial={reduced ? false : {opacity:0, scale:1.04}}
               animate={{opacity:1,scale:1}} transition={{duration:reduced?0:.8,ease:[.16,1,.3,1]}}>
-              <Image src={`/images/tasting-menu/course-${index+1}.webp`} alt={`${text(c.title)} · ${text(menuCopy.illustration)}`}
+              <Image src={`/images/tasting-menu/${c.image ?? `course-${index+1}.webp`}`} alt={`${text(c.title)} · ${text(menuCopy.illustration)}`}
                 fill sizes="(max-width: 820px) 100vw, 48vw" className={styles.photo} unoptimized priority={index===0}/>
             </motion.div>
             <span className={styles.plateIndex} aria-hidden>{nr}</span>
