@@ -10,6 +10,7 @@ export type Dictionary = {
     services: string;
     travels: string;
     cookbook: string;
+    tastingMenu: string;
     events: string;
     /** Local weekly delivery page (a route, not a home-page anchor). */
     theTable: string;
