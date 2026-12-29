@@ -64,6 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...areas.flatMap((a) =>
       route(`/private-chef/${a.slug}`, { changeFrequency: "monthly", priority: 0.9 }),
     ),
+    ...route("/tasting-menu", { changeFrequency: "monthly", priority: 0.8 }),
     ...route("/cookbook", { changeFrequency: "weekly", priority: 0.8 }),
     ...route("/the-table", { changeFrequency: "weekly", priority: 0.7 }),
     ...route("/reviews", { changeFrequency: "monthly", priority: 0.4 }),

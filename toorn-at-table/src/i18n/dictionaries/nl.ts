@@ -12,6 +12,7 @@ export const nl: Dictionary = {
     services: "Diensten",
     travels: "Reizen",
     cookbook: "Kookboek",
+    tastingMenu: "Menukaart",
     events: "Events",
     theTable: "Aan de deur",
     reviews: "Reviews",

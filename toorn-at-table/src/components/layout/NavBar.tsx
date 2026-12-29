@@ -70,7 +70,7 @@ export function NavBar() {
   }, [pathname]);
 
   // The mobile sheet must close when a section is picked, and also when
-  // the visitor rotates to landscape / resizes up past md where the
+  // the visitor rotates to landscape / resizes up past xl where the
   // inline links are visible instead. Close on Escape too — small
   // keyboard niceties that make sticky-mobile-nav not feel cheap.
   useEffect(() => {
@@ -79,7 +79,7 @@ export function NavBar() {
       if (e.key === "Escape") setOpen(false);
     };
     const onResize = () => {
-      if (window.innerWidth >= 1024) setOpen(false);
+      if (window.innerWidth >= 1280) setOpen(false);
     };
     window.addEventListener("keydown", onKey);
     window.addEventListener("resize", onResize);
@@ -89,7 +89,7 @@ export function NavBar() {
     };
   }, [open]);
 
-  // The full sitemap. On md+ it spreads inline in the bar; on < md
+  // The full sitemap. On xl+ it spreads inline in the bar; below xl
   // it lives behind a hamburger that slides a sheet down from the
   // bottom of the bar. Touch visitors get the same direct-jump
   // navigation desktop users have.
@@ -103,6 +103,7 @@ export function NavBar() {
     { href: "/#services", label: t.nav.services },
     { href: "/#travels", label: t.nav.travels },
     { href: "/#cookbook", label: t.nav.cookbook },
+    { href: "/tasting-menu", label: t.nav.tastingMenu },
     { href: "/#events", label: t.nav.events },
     { href: "/reviews", label: t.nav.reviews },
     { href: "/the-table", label: t.nav.theTable, highlight: true },
@@ -134,17 +135,16 @@ export function NavBar() {
             priority
             className="h-7 w-auto shrink-0 transition-transform duration-300 group-hover:rotate-[-4deg] sm:h-8"
           />
-          <span className="truncate lg:max-xl:hidden">TOORN at table</span>
+          <span className="truncate xl:max-[1450px]:hidden">TOORN at table</span>
         </Link>
         <div className="flex items-center gap-3 sm:gap-6 lg:gap-4 min-[1400px]:gap-6">
-          {/* Eight links: tight gaps and tracking from lg so the Spanish labels
-              fit a 1024px bar (the wordmark yields to the skull until xl);
-              the airier rhythm returns once there is room, from 1400px. */}
-          <ul className="hidden lg:flex items-center gap-3 min-[1400px]:gap-5">
+          {/* Nine links: the wordmark yields to the skull on narrower desktops.
+              The full menu stays accessible in the sheet below xl. */}
+          <ul className="hidden xl:flex items-center gap-2 min-[1500px]:gap-5">
             {links.map((link, i) => (
               <li
                 key={link.href}
-                className="flex items-center gap-3 min-[1400px]:gap-5"
+                className="flex items-center gap-2 min-[1500px]:gap-5"
               >
                 {i > 0 && (
                   <span aria-hidden className="text-ink/30 group-data-[dark]/nav:text-cream/25">
@@ -171,7 +171,7 @@ export function NavBar() {
             aria-expanded={open}
             aria-controls="mobile-nav-sheet"
             onClick={() => setOpen((v) => !v)}
-            className="relative inline-flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 bg-cream-warm/40 text-ink transition-colors hover:border-ink/30 hover:bg-cream-warm group-data-[dark]/nav:border-cream/20 group-data-[dark]/nav:bg-cream/5 group-data-[dark]/nav:text-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream lg:hidden"
+            className="relative inline-flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 bg-cream-warm/40 text-ink transition-colors hover:border-ink/30 hover:bg-cream-warm group-data-[dark]/nav:border-cream/20 group-data-[dark]/nav:bg-cream/5 group-data-[dark]/nav:text-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream xl:hidden"
           >
             {/* Two crossing strokes that morph between bars and an X.
                 Pure SVG so it never animates the DOM, only paint. */}
@@ -222,7 +222,7 @@ export function NavBar() {
               key="backdrop"
               role="presentation"
               onClick={() => setOpen(false)}
-              className="fixed inset-0 top-[3.25rem] z-40 bg-ink/30 backdrop-blur-[2px] lg:hidden"
+              className="fixed inset-0 top-[3.25rem] z-40 bg-ink/30 backdrop-blur-[2px] xl:hidden"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -234,7 +234,7 @@ export function NavBar() {
               role="dialog"
               aria-modal="true"
               aria-label={t.nav.menuOpen}
-              className="absolute left-0 right-0 top-full z-50 border-b border-ink/10 bg-cream shadow-[0_18px_36px_-18px_rgba(20,16,12,0.35)] lg:hidden"
+              className="absolute left-0 right-0 top-full z-50 max-h-[calc(100dvh-4rem)] overflow-y-auto border-b border-ink/10 bg-cream shadow-[0_18px_36px_-18px_rgba(20,16,12,0.35)] xl:hidden"
               initial={{ y: -12, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               exit={{ y: -12, opacity: 0 }}

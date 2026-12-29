@@ -196,6 +196,12 @@ export async function TheEvening({ recipes }: { recipes: Recipe[] }) {
                 </MenuEnvelope>
               </div>
 
+            <Reveal delay={0.2} className="mt-7">
+              <a href={localizedHref("/tasting-menu", locale)}
+                className="inline-flex items-center gap-3 rounded-full border border-gold/60 px-5 py-3 font-mono text-[11px] uppercase tracking-[0.17em] text-gold transition-colors hover:bg-gold hover:text-night">
+                {t.nav.tastingMenu} <span aria-hidden>↗</span>
+              </a>
+            </Reveal>
             <Reveal delay={0.25} className="mt-7">
               <a
                 href={localizedHref("/#contact", locale)}
