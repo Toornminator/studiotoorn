@@ -63,7 +63,7 @@ export const en: Dictionary = {
     eyebrow: "Services · What you can book",
     title: "Four ways to sit at the table.",
     intro:
-      "Private dinners from €185 per guest, groceries included. Everything is bespoke. The shape is below; we'll work out the details together.",
+      "Private dinners from €185 per guest, groceries and VAT included. Everything is bespoke. The shape is below; we'll work out the details together.",
     cards: {
       privateDinner: {
         eyebrow: "At your table",
@@ -416,7 +416,7 @@ export const en: Dictionary = {
     items: [
       {
         q: "What does it cost?",
-        a: "A private dinner starts at €185 per guest, and the groceries are always included. Everything is bespoke, so the courses and the ingredients set the final number. Tell me the shape of your evening and I send a first proposal, with a price, within a day. No surprises after that.",
+        a: "A private dinner starts at €185 per guest, and VAT and the groceries are always included. Everything is bespoke, so the courses and the ingredients set the final number. Tell me the shape of your evening and I send a first proposal, with a price, within a day. No surprises after that.",
       },
       {
         q: "Where do you cook?",
@@ -699,7 +699,7 @@ export const en: Dictionary = {
       {
         heading: "The service",
         body: [
-          "I'm Nick Toorn, working as a private chef from the Costa del Sol. I cook private dinners at your home or villa, longer in-residence weeks, small workshops, and the open-booking dinners I host myself. Everything is bespoke. There is no fixed menu. A private dinner starts at €185 per guest, groceries included; the written proposal states the exact price.",
+          "I'm Nick Toorn, working as a private chef from the Costa del Sol. I cook private dinners at your home or villa, longer in-residence weeks, small workshops, and the open-booking dinners I host myself. Everything is bespoke. There is no fixed menu. A private dinner starts at €185 per guest, groceries and VAT included; the written proposal states the exact price.",
         ],
       },
       {

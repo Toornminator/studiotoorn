@@ -43,9 +43,9 @@ export function ownPriceLine(locale: Locale): string | null {
   const { fromPerGuestEur: price, minimumGuests: min } = ownPricing;
   if (price === null) return null;
   const line = {
-    en: `TOORN at table: from €${price} per guest${min ? `, from ${min} guests` : ""}, groceries included.`,
-    es: `TOORN at table: desde ${price} € por persona${min ? `, a partir de ${min} comensales` : ""}, compra incluida.`,
-    nl: `TOORN at table: vanaf € ${price} per persoon${min ? `, vanaf ${min} gasten` : ""}, inclusief boodschappen.`,
+    en: `TOORN at table: from €${price} per guest${min ? `, from ${min} guests` : ""}, groceries and VAT included.`,
+    es: `TOORN at table: desde ${price}\u00a0€ por persona${min ? `, a partir de ${min} comensales` : ""}, compra e IVA incluidos.`,
+    nl: `TOORN at table: vanaf €\u00a0${price} per persoon${min ? `, vanaf ${min} gasten` : ""}, inclusief boodschappen en btw.`,
   };
   return line[locale];
 }

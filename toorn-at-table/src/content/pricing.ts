@@ -1,6 +1,6 @@
 /**
  * Nick's own starting price, given by him on 30 December 2026: from 185 euro
- * per guest, groceries always included. `null` hides it. It drives the line
+ * per guest, VAT and groceries always included. `null` hides it. It drives the line
  * above the market table, the Service schema and the offer on the home page.
  * The same number is also written out in the copy: areas.ts and
  * area-guide.ts, the dictionaries (services, FAQ, terms) and llms.txt.

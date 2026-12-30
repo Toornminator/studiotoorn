@@ -1,10 +1,12 @@
 import { Polaroid } from "@/components/polaroid/Polaroid";
 import { Reveal, RevealWords } from "@/components/ui/Reveal";
-import { getDictionary } from "@/i18n/server";
+import { guideCopy } from "@/content/area-guide";
+import { getCurrentLocale, getDictionary } from "@/i18n/server";
 import { BookingForm } from "./BookingForm";
 
 export async function Contact() {
   const t = await getDictionary();
+  const locale = await getCurrentLocale();
 
   return (
     <section
@@ -75,13 +77,13 @@ export async function Contact() {
           <div>
             <p className="text-ink/70">{t.contact.directWhatsApp}</p>
             <a
-              href="https://wa.me/31614412102"
+              href="https://wa.me/34607143631"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-1 block normal-case tracking-normal text-ink hover:text-tattoo-red"
               style={{ fontFamily: "var(--font-serif), serif", fontSize: 16, fontStyle: "italic" }}
             >
-              +31 6 14 41 21 02
+              {guideCopy.whatsapp[locale]}
             </a>
           </div>
           <div>

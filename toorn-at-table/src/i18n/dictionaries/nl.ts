@@ -63,7 +63,7 @@ export const nl: Dictionary = {
     eyebrow: "Diensten · Wat je kunt boeken",
     title: "Vier manieren om aan tafel te zitten.",
     intro:
-      "Privédiners vanaf € 185 per persoon, inclusief boodschappen. Alles op maat. Hieronder de vorm; de invulling bespreken we samen.",
+      "Privédiners vanaf € 185 per persoon, inclusief boodschappen en btw. Alles op maat. Hieronder de vorm; de invulling bespreken we samen.",
     cards: {
       privateDinner: {
         eyebrow: "Aan jouw tafel",
@@ -420,7 +420,7 @@ export const nl: Dictionary = {
     items: [
       {
         q: "Wat kost het?",
-        a: "Een privédiner begint bij € 185 per persoon, en de boodschappen zitten er altijd bij in. Alles is op maat, dus de gangen en de ingrediënten bepalen het uiteindelijke bedrag. Vertel me de vorm van je avond en ik stuur binnen een dag een eerste voorstel, met een prijs. Daarna geen verrassingen.",
+        a: "Een privédiner begint bij € 185 per persoon, en btw en boodschappen zitten er altijd bij in. Alles is op maat, dus de gangen en de ingrediënten bepalen het uiteindelijke bedrag. Vertel me de vorm van je avond en ik stuur binnen een dag een eerste voorstel, met een prijs. Daarna geen verrassingen.",
       },
       {
         q: "Waar kook je?",
@@ -703,7 +703,7 @@ export const nl: Dictionary = {
       {
         heading: "De dienst",
         body: [
-          "Ik ben Nick Toorn, werkzaam als private chef vanaf de Costa del Sol. Ik kook private dinners bij jou thuis of in een villa, langere weken op locatie, kleine workshops, en de open-inschrijving events die ik zelf organiseer. Alles is op maat. Er is geen vast menu. Een privédiner begint bij € 185 per persoon, inclusief boodschappen; in het schriftelijke voorstel staat de exacte prijs.",
+          "Ik ben Nick Toorn, werkzaam als private chef vanaf de Costa del Sol. Ik kook private dinners bij jou thuis of in een villa, langere weken op locatie, kleine workshops, en de open-inschrijving events die ik zelf organiseer. Alles is op maat. Er is geen vast menu. Een privédiner begint bij € 185 per persoon, inclusief boodschappen en btw; in het schriftelijke voorstel staat de exacte prijs.",
         ],
       },
       {

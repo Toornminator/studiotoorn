@@ -78,7 +78,7 @@ export async function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wa.me/31614412102"
+                  href="https://wa.me/34607143631"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-block py-1.5 hover:text-tattoo-mustard"

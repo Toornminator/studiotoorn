@@ -63,7 +63,7 @@ export const es: Dictionary = {
     eyebrow: "Servicios · Qué puedes reservar",
     title: "Cuatro maneras de sentarte a la mesa.",
     intro:
-      "Cenas privadas desde 185 € por persona, compra incluida. Todo a medida. Aquí va la forma; el contenido lo vemos juntos.",
+      "Cenas privadas desde 185 € por persona, compra e IVA incluidos. Todo a medida. Aquí va la forma; el contenido lo vemos juntos.",
     cards: {
       privateDinner: {
         eyebrow: "En tu mesa",
@@ -422,7 +422,7 @@ export const es: Dictionary = {
     items: [
       {
         q: "¿Cuánto cuesta?",
-        a: "Una cena privada empieza en 185 € por persona, y la compra siempre está incluida. Todo es a medida, así que los pases y el producto fijan la cifra final. Cuéntame la forma de tu velada y te envío una primera propuesta, con precio, en un día. Después, sin sorpresas.",
+        a: "Una cena privada empieza en 185 € por persona, y el IVA y la compra siempre están incluidos. Todo es a medida, así que los pases y el producto fijan la cifra final. Cuéntame la forma de tu velada y te envío una primera propuesta, con precio, en un día. Después, sin sorpresas.",
       },
       {
         q: "¿Dónde cocinas?",
@@ -705,7 +705,7 @@ export const es: Dictionary = {
       {
         heading: "El servicio",
         body: [
-          "Soy Nick Toorn, chef privado en la Costa del Sol. Cocino cenas privadas en tu casa o villa, semanas más largas en residencia, workshops pequeños, y las cenas de inscripción abierta que organizo yo mismo. Todo a medida. No hay menú fijo. Una cena privada empieza en 185 € por persona, compra incluida; la propuesta por escrito indica el precio exacto.",
+          "Soy Nick Toorn, chef privado en la Costa del Sol. Cocino cenas privadas en tu casa o villa, semanas más largas en residencia, workshops pequeños, y las cenas de inscripción abierta que organizo yo mismo. Todo a medida. No hay menú fijo. Una cena privada empieza en 185 € por persona, compra e IVA incluidos; la propuesta por escrito indica el precio exacto.",
         ],
       },
       {

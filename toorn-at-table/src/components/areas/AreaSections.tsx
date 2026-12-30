@@ -38,7 +38,7 @@ export function AreaActions({ locale }: { locale: Locale }) {
           {guideCopy.plan[locale]}
         </Link>
         <a
-          href="https://wa.me/31614412102"
+          href="https://wa.me/34607143631"
           target="_blank"
           rel="noopener noreferrer"
           className={TEXT_LINK}

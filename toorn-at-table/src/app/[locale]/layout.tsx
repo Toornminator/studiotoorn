@@ -190,6 +190,7 @@ const businessJsonLd = {
         "@type": "UnitPriceSpecification",
         minPrice: ownPricing.fromPerGuestEur ?? undefined,
         priceCurrency: "EUR",
+        valueAddedTaxIncluded: true,
         unitText: "guest",
       },
     },

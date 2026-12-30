@@ -98,6 +98,7 @@ export default async function AreaPage({ params }: Params) {
                   "@type": "UnitPriceSpecification",
                   minPrice: ownPricing.fromPerGuestEur,
                   priceCurrency: "EUR",
+                  valueAddedTaxIncluded: true,
                   unitText: "guest",
                 },
               },
