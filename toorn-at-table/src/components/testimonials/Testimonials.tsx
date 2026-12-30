@@ -29,7 +29,7 @@ export async function Testimonials() {
       aria-labelledby="testimonials-heading"
       className="relative w-full"
     >
-      <div className="mx-auto w-full max-w-6xl px-5 pb-32 md:px-12 md:pb-48">
+      <div className="mx-auto w-full max-w-6xl px-5 pb-8 pt-20 md:px-12 md:pb-12 md:pt-28">
         <header className="border-t border-ink/15 pt-12 md:pt-20">
           <Reveal
             as="p"
@@ -54,8 +54,9 @@ export async function Testimonials() {
             </span>
           </Reveal>
 
-          {/* Aggregate trust line — the number that earns the click. */}
-          <Reveal
+          {/* Aggregate trust line, from three reviews up: "5.0 from 1" reads
+              as thin, the review itself does not. */}
+          {count >= 3 && <Reveal
             delay={0.3}
             className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2"
           >
@@ -63,10 +64,10 @@ export async function Testimonials() {
             <span className="font-display text-ink" style={{ fontSize: 22 }}>
               {average.toFixed(1).replace(".", localeDecimal(locale))}
             </span>
-            <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55">
+            <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70">
               · {count} {copy.tablesServed}
             </span>
-          </Reveal>
+          </Reveal>}
         </header>
 
         <ul className="mt-12 grid grid-cols-1 gap-px overflow-hidden border border-ink/15 bg-ink/15 md:mt-16 md:grid-cols-2">
@@ -180,7 +181,7 @@ function TestimonialCard({ item, index }: { item: Testimonial; index: number }) 
           <span className="mt-1 font-display text-ink" style={{ fontSize: 17 }}>
             {item.author}
           </span>
-          <span className="font-mono text-[10px] uppercase tracking-[0.26em] text-ink/55">
+          <span className="font-mono text-[10px] uppercase tracking-[0.26em] text-ink/70">
             {[item.context, item.location].filter(Boolean).join(" · ")}
           </span>
         </figcaption>

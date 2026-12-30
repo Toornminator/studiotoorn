@@ -104,7 +104,7 @@ export function EventOverlay({
         >
           {formatLongDate(event.date, locale)}
           {event.startTime && (
-            <span className="text-ink/55">
+            <span className="text-ink/70">
               {" "}
               · {t.events.overlayFrom} {event.startTime}
             </span>
@@ -125,26 +125,26 @@ export function EventOverlay({
 
         <dl className="mt-10 grid grid-cols-2 gap-y-5 border-y border-ink/15 py-6 font-mono text-[11px] uppercase tracking-[0.22em] sm:grid-cols-4">
           <div>
-            <dt className="text-ink/45">{t.events.overlayLocation}</dt>
+            <dt className="text-ink/70">{t.events.overlayLocation}</dt>
             <dd className="mt-1 normal-case tracking-normal text-ink font-serif italic" style={{ fontSize: 14 }}>
               {event.location}
             </dd>
           </div>
           {event.city && (
             <div>
-              <dt className="text-ink/45">{t.events.overlayCity}</dt>
+              <dt className="text-ink/70">{t.events.overlayCity}</dt>
               <dd className="mt-1 text-ink">{event.city}</dd>
             </div>
           )}
           {event.priceEur !== undefined && (
             <div>
-              <dt className="text-ink/45">{t.events.overlayPricePer}</dt>
+              <dt className="text-ink/70">{t.events.overlayPricePer}</dt>
               <dd className="mt-1 text-ink">€ {event.priceEur}</dd>
             </div>
           )}
           {event.capacity && (
             <div>
-              <dt className="text-ink/45">
+              <dt className="text-ink/70">
                 {isPast ? t.events.guests : t.events.overlaySpots}
               </dt>
               <dd className="mt-1 text-ink">
@@ -207,7 +207,7 @@ export function EventOverlay({
                   </svg>
                 </a>
               </Magnetic>
-              <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/45">
+              <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
                 {t.events.responseTime}
               </p>
               {/* Guests who were there can leave a review, occasion prefilled. */}
@@ -226,7 +226,7 @@ export function EventOverlay({
               </a>
             </>
           ) : isSoldOut ? (
-            <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-ink/55">
+            <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-ink/70">
               {t.events.soldOutNote}
             </p>
           ) : (
@@ -251,7 +251,7 @@ export function EventOverlay({
                   </svg>
                 </a>
               </Magnetic>
-              <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/45">
+              <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
                 {t.events.responseTime}
               </p>
             </>

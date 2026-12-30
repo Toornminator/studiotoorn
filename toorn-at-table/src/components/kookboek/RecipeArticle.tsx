@@ -6,6 +6,13 @@ import { localizedHref, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/types";
 import type { EssayImage, Recipe, RecipeIngredient } from "@/lib/types";
 
+/** Recipes bring most visitors in; this is the way through to the service. */
+const COOK_FOR_YOU: Record<Locale, { title: string; link: string }> = {
+  en: { title: "Rather have it cooked for you?", link: "Book a private chef in Marbella" },
+  es: { title: "¿Prefieres que te lo cocinen?", link: "Reserva un chef privado en Marbella" },
+  nl: { title: "Liever dat ik het voor je kook?", link: "Boek een privéchef in Marbella" },
+};
+
 function formatTime(minutes?: number) {
   if (!minutes) return null;
   if (minutes < 60) return `${minutes} min`;
@@ -40,7 +47,7 @@ function EssayPhoto({ img, slug }: { img: EssayImage; slug: string }) {
         />
       </div>
       {img.caption && (
-        <figcaption className="mt-2 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/45">
+        <figcaption className="mt-2 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
           {img.caption}
         </figcaption>
       )}
@@ -93,7 +100,7 @@ export function RecipeArticle({
     <article className="mx-auto w-full max-w-4xl px-5 pb-28 pt-24 md:px-12 md:pb-40 md:pt-28">
       <Link
         href={localizedHref("/#cookbook", locale)}
-        className="group inline-flex items-center gap-2 rounded-[2px] font-mono text-[10px] uppercase tracking-[0.26em] text-ink/55 transition-colors hover:text-tattoo-red focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream"
+        className="group inline-flex items-center gap-2 rounded-[2px] font-mono text-[10px] uppercase tracking-[0.26em] text-ink/70 transition-colors hover:text-tattoo-red focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream"
       >
         <svg width="16" height="10" viewBox="0 0 16 10" fill="none" aria-hidden>
           <path
@@ -126,7 +133,7 @@ export function RecipeArticle({
       <p className="mt-10 font-mono text-[10px] uppercase tracking-[0.32em] text-tattoo-red">
         {CATEGORY_LABEL[recipe.category]}
         {recipe.seasons.length > 0 && (
-          <span className="text-ink/35">
+          <span className="text-ink/70">
             {" "}
             · {recipe.seasons.map((s) => SEASON_LABEL[s] ?? s).join(" / ")}
           </span>
@@ -182,13 +189,13 @@ export function RecipeArticle({
       <dl className="mt-12 grid grid-cols-2 gap-y-4 border-y border-ink/15 py-5 font-mono text-[11px] uppercase tracking-[0.22em] sm:grid-cols-4">
         {totalTime > 0 && (
           <div>
-            <dt className="text-ink/45">{t.cookbook.overlayTotalTime}</dt>
+            <dt className="text-ink/70">{t.cookbook.overlayTotalTime}</dt>
             <dd className="mt-1 text-ink">{formatTime(totalTime)}</dd>
           </div>
         )}
         {recipe.servings && (
           <div>
-            <dt className="text-ink/45">{t.cookbook.overlayServes}</dt>
+            <dt className="text-ink/70">{t.cookbook.overlayServes}</dt>
             <dd className="mt-1 text-ink">
               {recipe.servings} {t.cookbook.overlayServesUnit}
             </dd>
@@ -196,13 +203,13 @@ export function RecipeArticle({
         )}
         {recipe.difficulty && (
           <div>
-            <dt className="text-ink/45">{t.cookbook.overlayDifficulty}</dt>
+            <dt className="text-ink/70">{t.cookbook.overlayDifficulty}</dt>
             <dd className="mt-1 text-ink">{recipe.difficulty} / 5</dd>
           </div>
         )}
         {recipe.pairing && (
           <div className="col-span-2 sm:col-span-1">
-            <dt className="text-ink/45">{t.cookbook.overlayPairing}</dt>
+            <dt className="text-ink/70">{t.cookbook.overlayPairing}</dt>
             <dd
               className="mt-1 font-serif italic normal-case tracking-normal text-ink"
               style={{ fontSize: 14 }}
@@ -222,7 +229,7 @@ export function RecipeArticle({
             {grouped.map(([groupName, items]) => (
               <li key={groupName}>
                 {groupName !== "_" && (
-                  <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/45">
+                  <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
                     {groupName}
                   </p>
                 )}
@@ -241,7 +248,7 @@ export function RecipeArticle({
                       <span className="flex-1 text-ink">
                         {it.ingredient}
                         {it.note && (
-                          <span className="italic text-ink/55"> · {it.note}</span>
+                          <span className="italic text-ink/70"> · {it.note}</span>
                         )}
                       </span>
                     </li>
@@ -294,7 +301,20 @@ export function RecipeArticle({
         </section>
       </div>
 
-      <div className="mt-16 border-t border-ink/15 pt-10">
+      <aside className="mt-16 border-t border-ink/15 pt-10">
+        <p className="font-display text-ink" style={{ fontSize: "clamp(24px, 2.6vw, 34px)", lineHeight: 1.1 }}>
+          {COOK_FOR_YOU[locale].title}
+        </p>
+        <Link
+          href={localizedHref("/private-chef/marbella", locale)}
+          className="mt-3 inline-block py-1.5 font-serif text-ink underline decoration-tattoo-red decoration-2 underline-offset-[6px] transition-colors hover:text-tattoo-red"
+          style={{ fontSize: 19 }}
+        >
+          {COOK_FOR_YOU[locale].link}
+        </Link>
+      </aside>
+
+      <div className="mt-10">
         <Link
           href={localizedHref("/#cookbook", locale)}
           className="group inline-flex items-center gap-3 rounded-full bg-ink px-8 py-4 font-mono text-[11px] uppercase tracking-[0.26em] text-cream transition-colors hover:bg-tattoo-red focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream"

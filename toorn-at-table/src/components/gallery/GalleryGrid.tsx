@@ -189,7 +189,7 @@ function Lightbox({
           {i + 1} / {photos.length}
         </p>
         {photo.alt && (
-          <p className="mt-2 max-w-[90vw] truncate normal-case tracking-normal text-cream/55" style={{ fontFamily: "var(--font-serif), serif", fontSize: 13, fontStyle: "italic" }}>
+          <p className="mt-2 max-w-[90vw] truncate normal-case tracking-normal text-cream/70" style={{ fontFamily: "var(--font-serif), serif", fontSize: 13, fontStyle: "italic" }}>
             {photo.alt}
           </p>
         )}

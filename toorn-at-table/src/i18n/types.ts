@@ -27,6 +27,9 @@ export type Dictionary = {
   };
   hero: {
     establishedLine: string;
+    /** Primary button + link to the Marbella page with prices. */
+    ctaPlan: string;
+    ctaMarbella: string;
     tagline: string;
     handwrittenNote: string;
     /** Tiny scroll invitation pinned to the bottom of the hero. */

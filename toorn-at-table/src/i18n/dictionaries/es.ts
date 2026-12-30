@@ -24,7 +24,9 @@ export const es: Dictionary = {
     label: "Idioma",
   },
   hero: {
-    establishedLine: "Chef privado · Costa del Sol · Est. 2023",
+    establishedLine: "Chef privado · Marbella y Costa del Sol",
+    ctaPlan: "Planea tu cena",
+    ctaMarbella: "Chef privado Marbella: precios",
     tagline:
       "Ojo de fotógrafo. Años en uniforme. Una cocina de estrella para la precisión. Una mesa al sol, y nada más.",
     handwrittenNote: "comida de verdad, hecha a mano, a tu mesa",

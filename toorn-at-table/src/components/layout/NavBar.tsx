@@ -132,6 +132,7 @@ export function NavBar() {
             alt=""
             width={785}
             height={800}
+            sizes="40px"
             priority
             className="h-7 w-auto shrink-0 transition-transform duration-300 group-hover:rotate-[-4deg] sm:h-8"
           />
@@ -258,7 +259,7 @@ export function NavBar() {
                       <span className="truncate">{link.label}</span>
                       <span
                         aria-hidden
-                        className="ml-3 font-mono text-[10px] tracking-[0.3em] text-ink/35"
+                        className="ml-3 font-mono text-[10px] tracking-[0.3em] text-ink/70"
                       >
                         {String(i + 1).padStart(2, "0")}
                       </span>

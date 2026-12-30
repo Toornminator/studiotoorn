@@ -20,10 +20,11 @@ import { PREFIXED_LOCALES } from "@/i18n/config";
  * `Netlify-CDN-Cache-Control` is set on every page response so Netlify's CDN
  * serves the HTML from the edge in tens of milliseconds instead of cold-
  * starting a serverless function per visit (the multi-second mobile white
- * screen). `durable` opts into the cross-region cache, purged on every
+ * screen). A year is safe: pages only change with a deploy, which purges the
+ * cache. `durable` opts into the cross-region cache, purged on every
  * deploy, so a new weekly menu or event (a deploy) refreshes immediately.
  */
-const CDN_CACHE = "public, durable, s-maxage=3600, stale-while-revalidate=86400";
+const CDN_CACHE = "public, durable, s-maxage=31536000, stale-while-revalidate=86400";
 
 /** /beheer (any locale): per-visitor, behind a login, must never hit the CDN. */
 const PRIVATE_PATH = /^\/(?:(?:es|nl)\/)?beheer(?:\/|$)/;

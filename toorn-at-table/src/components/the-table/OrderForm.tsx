@@ -37,7 +37,7 @@ type FormState =
 const INITIAL: FormState = { status: "idle" };
 
 function inputClass(error?: string) {
-  return `mt-2 w-full border-b bg-transparent pb-2 font-serif text-ink placeholder:text-ink/30 focus:outline-none focus:border-ink focus-visible:rounded-[2px] focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream ${
+  return `mt-2 w-full border-b bg-transparent pb-2 font-serif text-ink placeholder:text-ink/70 focus:outline-none focus:border-ink focus-visible:rounded-[2px] focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream ${
     error ? "border-tattoo-red" : "border-ink/25"
   }`;
 }
@@ -55,7 +55,7 @@ function FieldLabel({
     <div className="flex items-baseline justify-between">
       <label
         htmlFor={htmlFor}
-        className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55"
+        className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70"
       >
         {children}
       </label>
@@ -222,7 +222,7 @@ export function OrderForm({
             autoComplete="street-address"
             className={inputClass(errors.address)}
           />
-          <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-ink/40">
+          <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-ink/70">
             {f.addressHint}
           </p>
         </div>
@@ -271,7 +271,7 @@ export function OrderForm({
 
       {/* Live total */}
       <div className="flex items-baseline justify-between border-t border-ink/15 pt-5">
-        <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55">
+        <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70">
           {f.totalLabel}
         </span>
         <span className="font-display text-ink" style={{ fontSize: 28 }}>
@@ -308,7 +308,7 @@ export function OrderForm({
           </p>
         )}
 
-        <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/40">
+        <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
           {f.cashNote}
         </p>
       </div>

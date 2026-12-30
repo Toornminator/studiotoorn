@@ -49,7 +49,7 @@ export function LegalPage({
         >
           {title}
         </h1>
-        <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.28em] text-ink/45">
+        <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70">
           {lastUpdated}
         </p>
 
@@ -95,7 +95,7 @@ export function LegalPage({
 
         <Link
           href={homeHref}
-          className="mt-12 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55 transition-colors hover:text-tattoo-red"
+          className="mt-12 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70 transition-colors hover:text-tattoo-red"
         >
           <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden>
             <path

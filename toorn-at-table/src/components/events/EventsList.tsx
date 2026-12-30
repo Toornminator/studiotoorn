@@ -33,7 +33,7 @@ export function EventsList({ events }: { events: EventItem[] }) {
 
   if (events.length === 0) {
     return (
-      <p className="mt-20 font-serif italic text-ink/55">
+      <p className="mt-20 font-serif italic text-ink/70">
         {t.events.emptyState}
       </p>
     );
@@ -69,9 +69,9 @@ export function EventsList({ events }: { events: EventItem[] }) {
                     className="font-display italic leading-[0.85] text-ink"
                     style={{ fontSize: "clamp(36px, 4.5vw, 60px)" }}
                   >
-                    {d.day} <span className="text-ink/65">{d.month}</span>
+                    {d.day} <span className="text-ink/70">{d.month}</span>
                   </div>
-                  <div className="mt-1 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/45">
+                  <div className="mt-1 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
                     {d.weekday} · {d.year}
                   </div>
                 </div>
@@ -83,10 +83,10 @@ export function EventsList({ events }: { events: EventItem[] }) {
                   >
                     {event.title}
                   </h3>
-                  <p className="mt-2 font-serif italic text-ink/65" style={{ fontSize: 16 }}>
+                  <p className="mt-2 font-serif italic text-ink/70" style={{ fontSize: 16 }}>
                     {event.location}
                     {event.city && (
-                      <span className="text-ink/40"> · {event.city}</span>
+                      <span className="text-ink/70"> · {event.city}</span>
                     )}
                   </p>
                   {event.menuTeaser && (
@@ -107,23 +107,23 @@ export function EventsList({ events }: { events: EventItem[] }) {
                           {event.capacity} {t.events.guests}
                         </span>
                       )}
-                      <span className="text-ink/40">{t.events.pastLabel}</span>
+                      <span className="text-ink/70">{t.events.pastLabel}</span>
                     </>
                   ) : isSoldOut ? (
-                    <span className="text-ink/40">{t.events.soldOut}</span>
+                    <span className="text-ink/70">{t.events.soldOut}</span>
                   ) : event.spotsAvailable !== undefined && event.capacity ? (
                     <>
                       <span className="text-ink">
                         {event.spotsAvailable} / {event.capacity}
                       </span>
-                      <span className="text-ink/40">{t.events.spotsSuffix}</span>
+                      <span className="text-ink/70">{t.events.spotsSuffix}</span>
                     </>
                   ) : (
-                    <span className="text-ink/40">{t.events.onRequest}</span>
+                    <span className="text-ink/70">{t.events.onRequest}</span>
                   )}
                 </div>
 
-                <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/45 transition-colors group-hover:text-tattoo-red">
+                <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70 transition-colors group-hover:text-tattoo-red">
                   <span className="hidden md:inline">{t.events.openLabel}</span>
                   <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden>
                     <path

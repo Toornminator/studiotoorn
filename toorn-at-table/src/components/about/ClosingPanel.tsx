@@ -36,9 +36,9 @@ export function ClosingPanel() {
           className="mt-8 font-serif italic leading-[1.02] text-ink"
           style={{ fontSize: "clamp(36px, 5.5vw, 72px)" }}
         >
-          <span className="text-ink/40">“</span>
+          <span className="text-ink/70">“</span>
           <InkWords lines={[t.closing.quoteLine1, t.closing.quoteLine2]} />
-          <span className="text-ink/40">”</span>
+          <span className="text-ink/70">”</span>
         </blockquote>
 
         {/* One viewport trigger on the parent; the wipe on the child runs
@@ -113,7 +113,7 @@ export function ClosingPanel() {
           viewport={{ once: true, amount: 0.5 }}
           transition={{ duration: 0.7, ease: REVEAL_EASE, delay: 0.4 }}
         >
-          <p className="font-mono text-[10px] uppercase tracking-[0.32em] text-ink/55">
+          <p className="font-mono text-[10px] uppercase tracking-[0.32em] text-ink/70">
             {t.closing.ctaIntro}
           </p>
           <Magnetic strength={0.45}>
@@ -141,7 +141,7 @@ export function ClosingPanel() {
               </svg>
             </a>
           </Magnetic>
-          <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/40">
+          <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
             {t.closing.ctaNote}
           </p>
         </motion.div>

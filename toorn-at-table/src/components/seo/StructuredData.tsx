@@ -169,13 +169,18 @@ function businessReviewSchema() {
     "@type": "LocalBusiness",
     "@id": `${SITE}/#business`,
     name: "TOORN at table",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: stats.average,
-      reviewCount: stats.count,
-      bestRating: 5,
-      worstRating: 1,
-    },
+    // An average of one or two reviews says nothing; it joins in from three.
+    ...(stats.count >= 3
+      ? {
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: stats.average,
+            reviewCount: stats.count,
+            bestRating: 5,
+            worstRating: 1,
+          },
+        }
+      : {}),
     review: getTestimonialReviews().map((r) => ({
       "@type": "Review",
       author: { "@type": "Person", name: r.author },
@@ -268,18 +273,17 @@ export function RecipeStructuredData({ recipe, locale }: { recipe: Recipe; local
   );
 }
 
-export function HomeStructuredData({
-  recipes,
-  events,
-}: {
-  recipes: Recipe[];
-  events: EventItem[];
-}) {
+/**
+ * Recipes are deliberately NOT described here: each one has its own page
+ * with its own Recipe markup. Repeating all of them on the home page told
+ * Google the site was a recipe collection (it ranked for "eierbal", and at
+ * position 74 for "private chef marbella") and added ~150 KB of JSON.
+ */
+export function HomeStructuredData({ events }: { events: EventItem[] }) {
   const graphs = [
     websiteSchema(),
     personSchema(),
     businessReviewSchema(),
-    ...recipes.map(recipeToSchema),
     ...events.map(eventToSchema),
   ].filter(Boolean);
   // Schema.org allows wrapping multiple entities in a single

@@ -24,7 +24,9 @@ export const nl: Dictionary = {
     label: "Taal",
   },
   hero: {
-    establishedLine: "Private chef · Costa del Sol · Est. 2023",
+    establishedLine: "Privéchef · Marbella & Costa del Sol",
+    ctaPlan: "Plan je avond",
+    ctaMarbella: "Privéchef Marbella: prijzen",
     tagline:
       "Een fotografenoog. Jaren in dienst. Een sterrenkeuken voor de precisie. Eén tafel in de zon, meer niet.",
     handwrittenNote: "echt eten, met de hand, aan jouw tafel",

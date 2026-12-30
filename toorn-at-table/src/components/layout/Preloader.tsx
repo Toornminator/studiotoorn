@@ -10,8 +10,8 @@ const SESSION_KEY = "toorn-preloader-shown";
 // curtain is on the LCP critical path for first-time visitors, so every
 // 100 ms here is first-paint time. Internal reveal delays below are timed
 // to all settle before this fires.
-const TOTAL_MS = 1400;
-const REDUCED_MS = 800;
+const TOTAL_MS = 700;
+const REDUCED_MS = 400;
 
 const COLORS = {
   bg: "#000000",
@@ -33,7 +33,13 @@ export function Preloader() {
     if (typeof window === "undefined") return;
 
     // Don't replay on internal navigation in the same session.
-    if (sessionStorage.getItem(SESSION_KEY)) {
+    // The head script also sets `preloader-skip` on every page but the
+    // home page: someone landing on a recipe or an area page from Google
+    // came for the content, not for a curtain.
+    if (
+      document.documentElement.classList.contains("preloader-skip") ||
+      sessionStorage.getItem(SESSION_KEY)
+    ) {
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setShow(false);
       return;

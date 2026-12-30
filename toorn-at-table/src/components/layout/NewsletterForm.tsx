@@ -167,7 +167,7 @@ export function NewsletterForm() {
           required
           placeholder={t.footer.newsletterPlaceholder}
           defaultValue={defaultEmail}
-          className="w-full rounded-full border border-ink/20 bg-cream-warm/40 py-3 pl-5 pr-14 font-serif text-ink placeholder:text-ink/35 focus:border-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+          className="w-full rounded-full border border-ink/20 bg-cream py-3 pl-5 pr-14 font-serif text-ink placeholder:text-ink/70 focus:border-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
           style={{ fontSize: 16, fontStyle: "italic" }}
         />
         <SubmitArrow pending={pending} t={t} />

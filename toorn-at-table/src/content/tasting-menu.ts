@@ -21,6 +21,7 @@ export const menuCopy = {
   start: tr("Explore the menu", "Explora el menú", "Ontdek het menu"),
   pick: tr("Choose a course", "Elige un pase", "Kies een gang"),
   course: tr("Course", "Pase", "Gang"),
+  glance: tr("The whole menu at a glance", "Todo el menú de un vistazo", "Het hele menu in één oogopslag"),
   taste: tr("On the palate", "En el paladar", "Op het palet"),
   origin: tr("Behind the ingredients", "Detrás de los ingredientes", "Het verhaal achter de ingrediënten"),
   read: tr("Read the origin story", "Descubre el origen", "Ontdek de herkomst"),
@@ -33,8 +34,8 @@ export const menuCopy = {
   ctaTitle: tr("Your table, your story.", "Tu mesa, tu historia.", "Jouw tafel, jouw verhaal."),
   ctaBody: tr("No two tables are the same. Tell me what you love, what you avoid, and what you want the evening to feel like.", "No hay dos mesas iguales. Cuéntame qué te gusta, qué prefieres evitar y cómo quieres sentirte esa noche.", "Geen twee tafels zijn hetzelfde. Vertel me waar je van houdt, wat je liever vermijdt en welk gevoel de avond moet geven."),
   cta: tr("Plan your private dinner", "Planea tu cena privada", "Plan je privé-diner"),
-  metaTitle: tr("Interactive tasting menu", "Menú degustación interactivo", "Interactieve menukaart"),
-  metaDescription: tr("Explore six courses from TOORN at table, their flavours, culinary origins and the stories behind the ingredients. A private dining experience on the Costa del Sol.", "Descubre seis pases de TOORN at table, sus sabores, orígenes culinarios e historias. Una experiencia gastronómica privada en la Costa del Sol.", "Ontdek zes gangen van TOORN at table, hun smaken, culinaire herkomst en ingrediëntenverhalen. Privé-dineren aan de Costa del Sol."),
+  metaTitle: tr("Private chef tasting menu, six courses", "Menú degustación de chef privado", "Proefmenu van een privéchef, 6 gangen"),
+  metaDescription: tr("Explore six courses from TOORN at table, their flavours, culinary origins and the stories behind the ingredients. Private dining on the Costa del Sol.", "Descubre seis pases de TOORN at table, sus sabores, orígenes culinarios e historias. Una experiencia gastronómica privada en la Costa del Sol.", "Ontdek zes gangen van TOORN at table, hun smaken, culinaire herkomst en ingrediëntenverhalen. Privé-dineren aan de Costa del Sol."),
 };
 
 export const tastingCourses: Course[] = [

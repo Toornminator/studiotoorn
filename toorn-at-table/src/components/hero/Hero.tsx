@@ -10,11 +10,13 @@ import {
 } from "framer-motion";
 import { useScrollMap } from "@/components/ui/useScrollMap";
 import { Polaroid } from "@/components/polaroid/Polaroid";
-import { useT } from "@/i18n/client";
+import Link from "next/link";
+import { useLocale, useT } from "@/i18n/client";
+import { localizedHref } from "@/i18n/config";
 
 const LETTER_STAGGER = 0.08;
 /** Must match --intro in globals.css. */
-const INTRO_S = 1.2;
+const INTRO_S = 0.55;
 const TOORN = "TOORN";
 
 /**
@@ -93,7 +95,7 @@ function ScrollCue({
         transition={{ delay, duration: reduce ? 0.001 : 0.7, ease: "easeOut" }}
         className="flex flex-col items-center gap-2.5"
       >
-        <span className="font-mono text-[10px] uppercase tracking-[0.34em] text-ink/45">
+        <span className="font-mono text-[10px] uppercase tracking-[0.34em] text-ink/70">
           {label}
         </span>
         <motion.svg
@@ -143,6 +145,7 @@ function HandwrittenNote({ delay, text }: { delay: number; text: string }) {
 
 export function Hero() {
   const t = useT();
+  const locale = useLocale();
   const reduceMotion = useReducedMotion();
   // The wordmark, "at table" and the two lines under it animate in CSS
   // (globals.css: hero-press / hero-misreg / hero-rise), timed from first
@@ -185,7 +188,7 @@ export function Hero() {
       id="hero"
       aria-labelledby="hero-heading"
       className="relative flex flex-col"
-      style={{ minHeight: "max(100svh, 640px)" }}
+      style={{ minHeight: "max(calc(100svh - 4.6rem), 620px)" }}
     >
       <motion.div
         style={{
@@ -208,11 +211,10 @@ export function Hero() {
                   a two-colour letterpress run. */}
               <span
                 aria-hidden
+                data-ink={TOORN}
                 className="hero-misreg pointer-events-none absolute inset-0 inline-flex select-none text-tattoo-red mix-blend-multiply"
                 style={{ animationDelay: "calc(var(--intro) + 0.45s)" }}
-              >
-                {TOORN}
-              </span>
+              />
               {TOORN.split("").map((letter, i) => (
                 // Each letter is pressed into the paper: it comes down large
                 // and soft, lands with a little give, then sits.
@@ -235,6 +237,7 @@ export function Hero() {
               animationDelay: "calc(var(--intro) + 0.42s)",
             }}
           >
+            {" "}
             at table
           </span>
           {/* Visually-hidden, localized descriptor so the page h1 carries the
@@ -250,7 +253,7 @@ export function Hero() {
 
         <p
           style={{ animationDelay: "calc(var(--intro) + 0.8s)" }}
-          className="hero-rise mt-8 font-mono text-[10px] uppercase tracking-[0.3em] text-ink/65 sm:mt-10 sm:text-xs sm:tracking-[0.32em]"
+          className="hero-rise mt-8 font-mono text-[11px] uppercase tracking-[0.12em] text-ink/80 sm:mt-10 sm:text-xs sm:tracking-[0.28em]"
         >
           {t.hero.establishedLine}
         </p>
@@ -265,6 +268,25 @@ export function Hero() {
         >
           {t.hero.tagline}
         </p>
+
+        {/* The two things a visitor comes for: a date, or the price. */}
+        <div
+          style={{ animationDelay: "calc(var(--intro) + 0.9s)" }}
+          className="hero-rise relative z-20 mt-8 flex flex-col items-center gap-x-8 gap-y-3 sm:flex-row"
+        >
+          <Link
+            href={localizedHref("/#contact", locale)}
+            className="inline-flex rounded-full bg-ink px-8 py-4 font-mono text-[12px] uppercase tracking-[0.2em] text-cream transition-colors hover:bg-tattoo-red focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream"
+          >
+            {t.hero.ctaPlan}
+          </Link>
+          <Link
+            href={localizedHref("/private-chef/marbella", locale)}
+            className="inline-block py-2 font-mono text-[12px] uppercase tracking-[0.12em] text-ink underline decoration-tattoo-red decoration-2 underline-offset-[6px] transition-colors hover:text-tattoo-red focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-4 focus-visible:ring-offset-cream"
+          >
+            {t.hero.ctaMarbella}
+          </Link>
+        </div>
 
         <HandwrittenNote delay={headlineEnd + 0.8} text={t.hero.handwrittenNote} />
 

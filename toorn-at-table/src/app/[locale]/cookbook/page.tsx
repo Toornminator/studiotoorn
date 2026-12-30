@@ -90,7 +90,7 @@ export default async function CookbookPage({ params }: Params) {
       <section className="mx-auto w-full max-w-6xl px-5 pb-32 md:px-12 md:pb-40">
         <Link
           href={localizedHref("/", locale)}
-          className="group inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.32em] text-ink/60 transition-colors hover:text-tattoo-red"
+          className="group inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.32em] text-ink/70 transition-colors hover:text-tattoo-red"
         >
           <svg
             width="14"

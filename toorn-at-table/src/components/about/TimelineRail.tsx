@@ -387,7 +387,7 @@ function ChapterPage({
           <span className="text-tattoo-red">
             {chapterPrefix} {chapter.number}
           </span>
-          <span className="text-right text-ink/45">{chapter.period}</span>
+          <span className="text-right text-ink/70">{chapter.period}</span>
         </div>
         <h3
           className="mt-5 font-display italic leading-[1.02] text-ink"
@@ -408,7 +408,7 @@ function ChapterPage({
             {chapter.marginalia}
           </p>
         )}
-        <span className="mt-auto pt-8 font-mono text-[10px] tracking-[0.3em] text-ink/35">
+        <span className="mt-auto pt-8 font-mono text-[10px] tracking-[0.3em] text-ink/70">
           {chapter.number} / {String(total).padStart(2, "0")}
         </span>
         {/* Stamped across the corner of the text, overlapping a little,
@@ -586,7 +586,7 @@ export function TimelineRail({
                         />
                         <span
                           className={`hidden font-mono text-[10px] uppercase tracking-[0.2em] transition-colors sm:block ${
-                            i === active ? "text-tattoo-red" : "text-ink/40 group-hover:text-ink/70"
+                            i === active ? "text-tattoo-red" : "text-ink/70 group-hover:text-ink/70"
                           }`}
                         >
                           {c.yearShort}
@@ -598,7 +598,7 @@ export function TimelineRail({
               </ol>
             </div>
             {!pinned && (
-              <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.26em] text-ink/45">
+              <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.26em] text-ink/70">
                 {swipeHint} <span aria-hidden>&rarr;</span>
               </p>
             )}

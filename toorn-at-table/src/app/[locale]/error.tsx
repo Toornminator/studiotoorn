@@ -101,7 +101,7 @@ export default function Error({
         </button>
         <Link
           href={localizedHref("/", locale)}
-          className="font-mono text-[11px] uppercase tracking-[0.28em] text-ink/60 underline-offset-4 transition-colors hover:text-tattoo-red hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream"
+          className="font-mono text-[11px] uppercase tracking-[0.28em] text-ink/70 underline-offset-4 transition-colors hover:text-tattoo-red hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream"
         >
           {t.home}
         </Link>

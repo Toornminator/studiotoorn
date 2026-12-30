@@ -53,7 +53,7 @@ export async function TheTableTeaser() {
                   {menu.spotsLeft} {copy.teaserSpotsLeft}
                 </span>
               ) : (
-                <span className="text-ink/50">{copy.teaserSoldOut}</span>
+                <span className="text-ink/70">{copy.teaserSoldOut}</span>
               )}
             </p>
           </div>
@@ -70,7 +70,7 @@ export async function TheTableTeaser() {
           </p>
 
           <div className="mt-7 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 border-t border-ink/15 pt-6">
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 font-mono text-[10px] uppercase tracking-[0.24em] text-ink/55">
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 font-mono text-[10px] uppercase tracking-[0.24em] text-ink/70">
               <span>
                 {copy.teaserDeliveryPrefix} {deliveryDay}
               </span>

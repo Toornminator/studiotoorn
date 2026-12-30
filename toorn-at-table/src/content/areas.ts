@@ -13,8 +13,8 @@ import type { LocalisedParagraphs, LocalisedString } from "@/lib/types";
  *  - `body` carries the brand voice and the area-specific texture
  *    (real neighbourhoods, real markets; nothing invented).
  *  - Every FAQ answer must stand alone when quoted out of context.
- *  - Prices stay honest: everything is bespoke, so the cost answer
- *    explains what the price depends on instead of naming a number.
+ *  - Prices stay honest: market prices carry their source and date, and
+ *    Nick's own from-price only appears once he sets it (pricing.ts).
  */
 
 export type AreaFaq = { q: LocalisedString; a: LocalisedString };
@@ -47,14 +47,14 @@ export const areas: AreaContent[] = [
       nl: "Privéchef in Marbella",
     },
     metaTitle: {
-      en: "Private chef in Marbella · Michelin-trained, at your villa",
-      es: "Chef privado en Marbella · Formación Michelin, en tu villa",
-      nl: "Privéchef in Marbella · Michelin-getraind, bij jou aan huis",
+      en: "Private chef in Marbella: prices, menus and booking",
+      es: "Chef privado en Marbella a domicilio: precios y menús",
+      nl: "Privéchef in Marbella: prijzen, menu's en boeken",
     },
     metaDescription: {
-      en: "Nick Toorn cooks private dinners, villa weeks and workshops at homes across Marbella: Golden Mile, Puerto Banús, Nueva Andalucía, Sierra Blanca. Market-fresh, bespoke menus in English, Spanish or Dutch.",
-      es: "Nick Toorn cocina cenas privadas, semanas de villa y talleres en casas de toda Marbella: Milla de Oro, Puerto Banús, Nueva Andalucía, Sierra Blanca. Menús a medida con producto del mercado, en español, inglés o neerlandés.",
-      nl: "Nick Toorn kookt privédiners, villaweken en workshops aan huis in heel Marbella: Golden Mile, Puerto Banús, Nueva Andalucía, Sierra Blanca. Marktvers en op maat, in het Nederlands, Engels of Spaans.",
+      en: "Michelin-trained private chef Nick Toorn cooks at your villa in Marbella. See what a private chef costs, what is included and a sample menu.",
+      es: "Nick Toorn, chef a domicilio con formación Michelin, cocina en tu villa en Marbella. Mira cuánto cuesta, qué incluye y un menú de ejemplo.",
+      nl: "Nederlandse kok aan huis in Marbella: Nick Toorn kookt in jouw villa. Bekijk wat een privéchef kost, wat erbij zit en een voorbeeldmenu.",
     },
     definition: {
       en: "Nick Toorn is a Michelin-trained private chef who cooks at homes and villas across Marbella and the wider Costa del Sol. He shops the market the same morning, cooks a bespoke menu in your kitchen in full view, and leaves the kitchen cleaner than he found it. Private dinners, villa weeks, hands-on workshops and small events, in English, Spanish or Dutch.",
@@ -83,9 +83,9 @@ export const areas: AreaContent[] = [
           nl: "Wat kost een privéchef in Marbella?",
         },
         a: {
-          en: "There is no fixed price list, because every menu is built from scratch for your table. The cost depends on the number of guests, the number of courses, and the ingredients we choose together. Send the date and party size through the contact form and you get a clear, personal quote within 24 hours.",
-          es: "No hay tarifa fija, porque cada menú se construye desde cero para tu mesa. El precio depende del número de comensales, los pases y el producto que elijamos juntos. Envía la fecha y el número de personas por el formulario de contacto y recibes un presupuesto claro y personal en 24 horas.",
-          nl: "Er is geen vaste prijslijst, omdat elk menu vanaf nul wordt gebouwd voor jouw tafel. De prijs hangt af van het aantal gasten, het aantal gangen en de ingrediënten die we samen kiezen. Stuur de datum en het aantal personen via het contactformulier en je krijgt binnen 24 uur een heldere, persoonlijke offerte.",
+          en: "Published prices in Marbella run from about €75 to €159 per guest, or €550 to €950 per dinner plus groceries (four providers, checked December 2026). At TOORN at table the price depends on the number of guests, the courses and the ingredients. Send the date and party size and you get a written quote within 24 hours.",
+          es: "Los precios publicados en Marbella van de unos 75 € a 159 € por persona, o de 550 € a 950 € por cena más la compra (cuatro proveedores, consultados en diciembre de 2026). En TOORN at table el precio depende del número de comensales, los pases y el producto. Envía la fecha y cuántos sois y recibes un presupuesto por escrito en 24 horas.",
+          nl: "Gepubliceerde prijzen in Marbella lopen van ongeveer € 75 tot € 159 per persoon, of € 550 tot € 950 per diner plus boodschappen (vier aanbieders, bekeken in december 2026). Bij TOORN at table hangt de prijs af van het aantal gasten, de gangen en de ingrediënten. Stuur de datum en het aantal personen en je krijgt binnen 24 uur een offerte op papier.",
         },
       },
       {
@@ -122,6 +122,54 @@ export const areas: AreaContent[] = [
           en: "For villa weeks and high-season dates (July, August, holidays), book as early as you can; those fill first. A single dinner can often be arranged within the same week if the calendar allows. Sending the date early never hurts: you get an answer within 24 hours either way.",
           es: "Para semanas de villa y fechas de temporada alta (julio, agosto, festivos), reserva lo antes posible; eso se llena primero. Una cena suelta a menudo se puede organizar en la misma semana si el calendario lo permite. Enviar la fecha pronto nunca está de más: en cualquier caso respondo en 24 horas.",
           nl: "Voor villaweken en hoogseizoendata (juli, augustus, feestdagen) boek je zo vroeg mogelijk; die zitten het eerst vol. Een los diner kan vaak nog in dezelfde week als de agenda het toelaat. Vroeg je datum doorsturen kan nooit kwaad: je krijgt hoe dan ook binnen 24 uur antwoord.",
+        },
+      },
+      {
+        q: {
+          en: "Can a private chef cook in a holiday rental in Marbella?",
+          es: "¿Puede un chef privado cocinar en un alquiler vacacional en Marbella?",
+          nl: "Kan een privéchef koken in een vakantiehuis in Marbella?",
+        },
+        a: {
+          en: "Yes. Nick Toorn cooks in rented villas, apartments and Airbnbs as well as private homes. Tell him what the kitchen has when you book; he has cooked on anything from two burners to a full villa kitchen.",
+          es: "Sí. Nick Toorn cocina en villas de alquiler, apartamentos y Airbnbs, además de en casas particulares. Cuéntale qué hay en la cocina al reservar; ha cocinado desde con dos fuegos hasta en cocinas de villa completas.",
+          nl: "Ja. Nick Toorn kookt in gehuurde villa's, appartementen en Airbnb's, en ook bij mensen thuis. Vertel bij het boeken wat er in de keuken staat; hij kookte al op alles tussen twee pitten en een complete villakeuken.",
+        },
+      },
+      {
+        q: {
+          en: "Can you cook for allergies, vegetarians or gluten-free guests?",
+          es: "¿Cocinas para alergias, vegetarianos o invitados sin gluten?",
+          nl: "Kook je ook voor allergieën, vegetariërs of glutenvrij?",
+        },
+        a: {
+          en: "Yes. Tell Nick about allergies and diets when you book and the menu is built around them, even if that means a separate dish for one guest. If he cannot safely guarantee something, he says so up front.",
+          es: "Sí. Cuéntale a Nick las alergias y dietas al reservar y el menú se construye alrededor, aunque haya que preparar un plato aparte para una sola persona. Si no puede garantizar algo con seguridad, lo dice de antemano.",
+          nl: "Ja. Geef allergieën en dieetwensen door bij het boeken en Nick bouwt het menu eromheen, ook als dat een apart gerecht voor één gast betekent. Kan hij iets niet veilig garanderen, dan zegt hij dat vooraf.",
+        },
+      },
+      {
+        q: {
+          en: "Can I hire a private chef in Marbella for a whole week?",
+          es: "¿Puedo contratar un chef privado en Marbella para toda la semana?",
+          nl: "Kan ik in Marbella een privéchef voor een hele week inhuren?",
+        },
+        a: {
+          en: "Yes. For a villa week Nick Toorn cooks dinner every day, with breakfast or lunch if you want it, and shops along the way. The menus and the payment schedule are agreed together before you arrive.",
+          es: "Sí. En una semana de villa Nick Toorn cocina la cena cada día, con desayuno o comida si quieres, y se encarga de la compra. Los menús y el calendario de pagos se acuerdan juntos antes de tu llegada.",
+          nl: "Ja. In een villaweek kookt Nick Toorn elke dag het diner, met ontbijt of lunch als je dat wilt, en doet hij onderweg de boodschappen. De menu's en het betaalschema spreken jullie samen af voordat je aankomt.",
+        },
+      },
+      {
+        q: {
+          en: "Do you do birthdays and hen parties in Marbella?",
+          es: "¿Haces cumpleaños y despedidas en Marbella?",
+          nl: "Doe je ook verjaardagen en vrijgezellenfeesten in Marbella?",
+        },
+        a: {
+          en: "Yes. Birthdays, hen parties and groups of friends are welcome, with a full menu, sharing plates or one big paella on the terrace. Send the date, the number of guests and the villa's area for a proposal.",
+          es: "Sí. Cumpleaños, despedidas y grupos de amigos son bienvenidos, con un menú completo, platos para compartir o una gran paella en la terraza. Envía la fecha, el número de invitados y la zona de la villa y recibes una propuesta.",
+          nl: "Ja. Verjaardagen, vrijgezellenfeesten en vriendengroepen zijn welkom, met een compleet menu, gerechten om te delen of één grote paella op het terras. Stuur de datum, het aantal gasten en de wijk van de villa voor een voorstel.",
         },
       },
     ],

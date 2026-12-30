@@ -22,7 +22,7 @@ export function TastingMenu() {
       document.getElementById("tasting-courses")?.scrollIntoView({ behavior: reduced ? "instant" : "smooth", block: "start" });
     }
   };
-  return <main className={styles.root} data-nav-dark>
+  return <div className={styles.root} data-nav-dark>
     <div className={styles.shell}>
       <header className={styles.header}>
         <p className={styles.eyebrow}>{text(menuCopy.eyebrow)}</p>
@@ -75,6 +75,17 @@ export function TastingMenu() {
           <button type="button" onClick={()=>select(index===5?0:index+1,true)}>{text(index===5?menuCopy.restart:menuCopy.next)} →</button>
         </div>
       </section>
+      {/* The panel above only holds one course; this keeps all six readable
+          at once, for guests and for search engines alike. */}
+      <section className={styles.glance}>
+        <h2>{text(menuCopy.glance)}</h2>
+        <ol>
+          {tastingCourses.map((course, i) => <li key={i}>
+            <h3>{text(course.title)}</h3>
+            <p>{text(course.subtitle)}</p>
+          </li>)}
+        </ol>
+      </section>
       <p className={styles.note}>{text(menuCopy.sample)}</p>
       <section className={styles.closing}>
         <p className={styles.eyebrow}>TOORN at table · Costa del Sol</p>
@@ -83,5 +94,5 @@ export function TastingMenu() {
         <Link className={styles.cta} href={localizedHref("/#contact",locale)}>{text(menuCopy.cta)} <span aria-hidden>↗</span></Link>
       </section>
     </div>
-  </main>
+  </div>
 }

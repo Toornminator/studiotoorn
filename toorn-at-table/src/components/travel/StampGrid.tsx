@@ -156,17 +156,17 @@ export function StampGrid({ locations }: { locations: TravelLocation[] }) {
 
   return (
     <>
-      <div className="mt-12 flex items-baseline justify-between gap-4 border-t border-ink/15 pt-6 font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55">
+      <div className="mt-12 flex items-baseline justify-between gap-4 border-t border-ink/15 pt-6 font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70">
         <span className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <span>{legend}</span>
-          <span aria-hidden className="text-tattoo-red/70">
+          <span aria-hidden className="text-tattoo-red">
             ↳ {t.travel.tapHint}
           </span>
         </span>
         {currentLocation && (
-          <span className="text-ink/40">
+          <span className="text-ink/70">
             {currentLocation.name}{" "}
-            <span className="text-ink/30">
+            <span className="text-ink/70">
               · {currentIndex + 1} / {locations.length}
             </span>
           </span>
@@ -333,7 +333,7 @@ function SvgStamp({
     <svg
       viewBox="0 0 200 200"
       className={`block h-full w-full ${
-        isFeatured ? "text-ink" : "text-ink/45"
+        isFeatured ? "text-ink" : "text-ink/70"
       }`}
       aria-hidden
     >

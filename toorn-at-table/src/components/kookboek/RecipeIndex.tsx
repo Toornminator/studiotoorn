@@ -103,7 +103,7 @@ export function RecipeIndex({ recipes }: { recipes: Recipe[] }) {
         />
       </div>
 
-      <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/45">
+      <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
         {filtered.length}{" "}
         {filtered.length === 1 ? t.cookbook.resultsOne : t.cookbook.resultsMany}
       </p>
@@ -171,11 +171,11 @@ export function RecipeIndex({ recipes }: { recipes: Recipe[] }) {
                 </p>
               )}
 
-              <div className="mt-auto flex w-full items-center justify-between pt-3 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/55">
+              <div className="mt-auto flex w-full items-center justify-between pt-3 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
                 <span>
                   {formatMinutes(recipe.prepMinutes, recipe.cookMinutes) ?? "·"}
                 </span>
-                <span className="inline-flex items-center gap-1 text-ink/40 transition-colors group-hover:text-tattoo-red">
+                <span className="inline-flex items-center gap-1 text-ink/70 transition-colors group-hover:text-tattoo-red">
                   {t.events.openLabel}
                   <svg width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden>
                     <path
@@ -195,7 +195,7 @@ export function RecipeIndex({ recipes }: { recipes: Recipe[] }) {
       </div>
 
       {filtered.length === 0 && (
-        <p className="mt-12 text-center font-serif italic text-ink/55">
+        <p className="mt-12 text-center font-serif italic text-ink/70">
           {t.cookbook.noResults}
         </p>
       )}
@@ -222,7 +222,7 @@ function FilterRow<T extends string>({
 }) {
   return (
     <div className="flex flex-wrap items-center gap-2">
-      <span className="mr-3 font-mono text-[10px] uppercase tracking-[0.28em] text-ink/40">
+      <span className="mr-3 font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70">
         {label}
       </span>
       {options.map((opt) => {
@@ -234,7 +234,7 @@ function FilterRow<T extends string>({
             className={`rounded-full border px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.2em] transition-colors ${
               active
                 ? "border-ink bg-ink text-cream"
-                : "border-ink/20 bg-transparent text-ink/65 hover:border-ink/40 hover:text-ink"
+                : "border-ink/20 bg-transparent text-ink/70 hover:border-ink/40 hover:text-ink"
             }`}
           >
             {opt.label}

@@ -52,7 +52,7 @@ function EssayPhoto({ img, slug }: { img: EssayImage; slug: string }) {
         />
       </div>
       {img.caption && (
-        <figcaption className="mt-2 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/45">
+        <figcaption className="mt-2 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
           {img.caption}
         </figcaption>
       )}
@@ -236,7 +236,7 @@ export function RecipeOverlay({
         <p className="font-mono text-[10px] uppercase tracking-[0.32em] text-tattoo-red">
           {CATEGORY_LABEL[recipe.category]}
           {recipe.seasons.length > 0 && (
-            <span className="text-ink/35">
+            <span className="text-ink/70">
               {" "}
               · {recipe.seasons.map((s) => SEASON_LABEL[s] ?? s).join(" / ")}
             </span>
@@ -299,13 +299,13 @@ export function RecipeOverlay({
         <dl className="mt-12 grid grid-cols-2 gap-y-4 border-y border-ink/15 py-5 font-mono text-[11px] uppercase tracking-[0.22em] sm:grid-cols-4">
           {totalTime > 0 && (
             <div>
-              <dt className="text-ink/45">{t.cookbook.overlayTotalTime}</dt>
+              <dt className="text-ink/70">{t.cookbook.overlayTotalTime}</dt>
               <dd className="mt-1 text-ink">{formatTime(totalTime)}</dd>
             </div>
           )}
           {recipe.servings && (
             <div>
-              <dt className="text-ink/45">{t.cookbook.overlayServes}</dt>
+              <dt className="text-ink/70">{t.cookbook.overlayServes}</dt>
               <dd className="mt-1 text-ink">
                 {recipe.servings} {t.cookbook.overlayServesUnit}
               </dd>
@@ -313,13 +313,13 @@ export function RecipeOverlay({
           )}
           {recipe.difficulty && (
             <div>
-              <dt className="text-ink/45">{t.cookbook.overlayDifficulty}</dt>
+              <dt className="text-ink/70">{t.cookbook.overlayDifficulty}</dt>
               <dd className="mt-1 text-ink">{recipe.difficulty} / 5</dd>
             </div>
           )}
           {recipe.pairing && (
             <div className="col-span-2 sm:col-span-1">
-              <dt className="text-ink/45">{t.cookbook.overlayPairing}</dt>
+              <dt className="text-ink/70">{t.cookbook.overlayPairing}</dt>
               <dd className="mt-1 text-ink normal-case tracking-normal font-serif italic" style={{ fontSize: 14 }}>
                 {recipe.pairing}
               </dd>
@@ -337,7 +337,7 @@ export function RecipeOverlay({
               {grouped.map(([groupName, items]) => (
                 <li key={groupName}>
                   {groupName !== "_" && (
-                    <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/45">
+                    <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
                       {groupName}
                     </p>
                   )}
@@ -356,7 +356,7 @@ export function RecipeOverlay({
                         <span className="flex-1 text-ink">
                           {it.ingredient}
                           {it.note && (
-                            <span className="text-ink/55 italic">
+                            <span className="text-ink/70 italic">
                               {" "}
                               · {it.note}
                             </span>

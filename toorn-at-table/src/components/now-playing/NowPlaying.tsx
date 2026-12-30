@@ -54,11 +54,11 @@ export function NowPlaying({ data }: { data: NowPlayingData }) {
         <span className="normal-case tracking-normal font-serif italic text-ink">
           {data.track}
         </span>
-        <span className="text-ink/50 normal-case tracking-normal font-serif italic">
+        <span className="text-ink/70 normal-case tracking-normal font-serif italic">
           · {data.artist}
         </span>
         {hasEmbed && (
-          <span className="ml-2 text-[9px] tracking-[0.28em] text-ink/40 group-hover:text-tattoo-red">
+          <span className="ml-2 text-[9px] tracking-[0.28em] text-ink/70 group-hover:text-tattoo-red">
             {expanded ? "[ close ]" : "[ play ]"}
           </span>
         )}
@@ -97,9 +97,9 @@ export function NowPlaying({ data }: { data: NowPlayingData }) {
  */
 export function NowPlayingBadge({ data }: { data: NowPlayingData }) {
   return (
-    <span className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.2em] text-ink/45">
+    <span className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.2em] text-ink/70">
       <span aria-hidden>♪</span>
-      <span className="normal-case tracking-normal font-serif italic text-ink/65">
+      <span className="normal-case tracking-normal font-serif italic text-ink/70">
         {data.artist}
       </span>
     </span>

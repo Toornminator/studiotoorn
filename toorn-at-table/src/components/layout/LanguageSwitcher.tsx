@@ -65,7 +65,7 @@ export function LanguageSwitcher() {
             className={`px-2.5 py-1 transition-colors duration-150 focus:outline-none focus-visible:shadow-[inset_0_0_0_2px_#c8202a] ${
               active
                 ? "bg-ink text-cream group-data-[dark]/nav:bg-cream group-data-[dark]/nav:text-ink"
-                : "text-ink/65 hover:text-ink group-data-[dark]/nav:text-cream/60 group-data-[dark]/nav:hover:text-cream"
+                : "text-ink/70 hover:text-ink group-data-[dark]/nav:text-cream/70 group-data-[dark]/nav:hover:text-cream"
             }`}
           >
             {LOCALE_LABELS[locale]}

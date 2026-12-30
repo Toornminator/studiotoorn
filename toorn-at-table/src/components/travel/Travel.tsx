@@ -60,7 +60,7 @@ export async function Travel() {
         </header>
 
         {locations.length === 0 ? (
-          <p className="mt-16 font-serif italic text-ink/55">
+          <p className="mt-16 font-serif italic text-ink/70">
             {t.travel.emptyState}
           </p>
         ) : (

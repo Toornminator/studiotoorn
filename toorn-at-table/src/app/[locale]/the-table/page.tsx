@@ -69,12 +69,12 @@ export default async function TheTablePage({ params }: Params) {
           </span>
         </Reveal>
         {menu && (
-          <Reveal delay={0.3} className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.24em] text-ink/55">
+          <Reveal delay={0.3} className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[11px] uppercase tracking-[0.24em] text-ink/70">
             <span>
               {copy.teaserDeliveryPrefix} {deliveryDay}
             </span>
             <span aria-hidden className="text-ink/25">·</span>
-            <span className={menu.orderingOpen ? "text-tattoo-red" : "text-ink/55"}>
+            <span className={menu.orderingOpen ? "text-tattoo-red" : "text-ink/70"}>
               {menu.orderingOpen
                 ? `${menu.spotsLeft} ${copy.spotsLeftLabel}`
                 : copy.soldOutLabel}
@@ -113,17 +113,17 @@ export default async function TheTablePage({ params }: Params) {
             </ul>
 
             <div className="mt-8 flex flex-wrap items-end justify-between gap-x-8 gap-y-5 border-t border-ink/15 pt-6">
-              <div className="flex flex-wrap gap-x-10 gap-y-4 font-mono text-[10px] uppercase tracking-[0.24em] text-ink/55">
+              <div className="flex flex-wrap gap-x-10 gap-y-4 font-mono text-[10px] uppercase tracking-[0.24em] text-ink/70">
                 <span className="flex flex-col gap-1">
-                  <span className="text-ink/40">{copy.deliveryDayLabel}</span>
+                  <span className="text-ink/70">{copy.deliveryDayLabel}</span>
                   <span className="text-ink/80">{deliveryDay}</span>
                 </span>
                 <span className="flex flex-col gap-1">
-                  <span className="text-ink/40">{copy.orderByLabel}</span>
+                  <span className="text-ink/70">{copy.orderByLabel}</span>
                   <span className="text-ink/80">{orderByDay}</span>
                 </span>
                 <span className="flex flex-col gap-1">
-                  <span className="text-ink/40">{copy.spotsLeftLabel}</span>
+                  <span className="text-ink/70">{copy.spotsLeftLabel}</span>
                   <span className={menu.orderingOpen ? "text-tattoo-red" : "text-ink/80"}>
                     {menu.orderingOpen ? menu.spotsLeft : copy.soldOutLabel}
                   </span>
@@ -131,15 +131,15 @@ export default async function TheTablePage({ params }: Params) {
               </div>
               <span className="font-display text-ink" style={{ fontSize: "clamp(28px, 3vw, 40px)" }}>
                 €{menu.pricePerPortion}
-                <span className="ml-2 font-mono text-[10px] uppercase tracking-[0.24em] text-ink/45">
+                <span className="ml-2 font-mono text-[10px] uppercase tracking-[0.24em] text-ink/70">
                   {copy.perPerson}
                 </span>
               </span>
             </div>
 
             {menu.allergens && (
-              <p className="mt-6 border-t border-ink/10 pt-5 font-serif text-ink/55" style={{ fontSize: 13.5, lineHeight: 1.5 }}>
-                <span className="font-mono text-[10px] uppercase tracking-[0.24em] text-ink/45">
+              <p className="mt-6 border-t border-ink/10 pt-5 font-serif text-ink/70" style={{ fontSize: 13.5, lineHeight: 1.5 }}>
+                <span className="font-mono text-[10px] uppercase tracking-[0.24em] text-ink/70">
                   {copy.allergensLabel}:{" "}
                 </span>
                 {menu.allergens}

@@ -42,17 +42,19 @@ export default async function Home({ params }: Params) {
 
   return (
     <>
-      {/* Recipe + Event + WebSite + Person JSON-LD. Lifts the home
-          page into Google's recipe carousel and event vertical, and
-          gives the brand a richer Knowledge Graph node. */}
-      <HomeStructuredData recipes={recipes} events={events} />
+      {/* WebSite + Person + Event + Review JSON-LD: the home page is about
+          the chef. Recipe markup lives on each recipe's own page. */}
+      <HomeStructuredData events={events} />
 
       <Hero />
       <About />
-      <CookbookTeaser recipes={recipes} />
-      <Timeline />
+      {/* What you can book, what the night is and what guests say come
+          first; the story, the travels and the cookbook follow. */}
       <Services />
       <TheEvening recipes={recipes} />
+      <Testimonials />
+      <CookbookTeaser recipes={recipes} />
+      <Timeline />
       <Marquee items={t.marquee.primary} />
       <Travel />
       <Stats />
@@ -62,7 +64,6 @@ export default async function Home({ params }: Params) {
       <Events />
       <TheTableTeaser />
       <ClosingPanel />
-      <Testimonials />
       <Faq />
       <Contact />
       <NetlifyFormSchema />

@@ -41,7 +41,7 @@ function Stat({
       >
         <Counter value={value} />
       </motion.p>
-      <p className="font-serif italic text-ink/65" style={{ fontSize: 15 }}>
+      <p className="font-serif italic text-ink/70" style={{ fontSize: 15 }}>
         {subline}
       </p>
     </Reveal>

@@ -77,7 +77,16 @@ export async function Kookboek() {
           </Reveal>
         </header>
 
-        <RecipeMenu recipes={recipes} />
+        <RecipeMenu
+          recipes={recipes.map(({ slug, title, category, heroImage, prepMinutes, cookMinutes }) => ({
+            slug,
+            title,
+            category,
+            heroImage,
+            prepMinutes,
+            cookMinutes,
+          }))}
+        />
       </div>
     </section>
   );

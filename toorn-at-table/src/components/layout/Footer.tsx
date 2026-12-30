@@ -53,7 +53,7 @@ export async function Footer() {
                 filter: "drop-shadow(0 10px 20px rgba(0,0,0,0.45))",
               }}
             />
-            <p className="font-mono text-[10px] uppercase tracking-[0.32em] text-cream/50">
+            <p className="font-mono text-[10px] uppercase tracking-[0.32em] text-cream/70">
               {t.footer.brandEyebrow}
             </p>
             <p
@@ -66,7 +66,7 @@ export async function Footer() {
             </p>
             <ul className="mt-6 space-y-1.5 font-serif italic text-cream/80" style={{ fontSize: 16 }}>
               <li>
-                <a href={`mailto:${t.footer.contactEmail}`} className="hover:text-tattoo-mustard">
+                <a href={`mailto:${t.footer.contactEmail}`} className="inline-block py-1.5 hover:text-tattoo-mustard">
                   {t.footer.contactEmail}
                 </a>
               </li>
@@ -75,7 +75,7 @@ export async function Footer() {
                   href="https://wa.me/31614412102"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-tattoo-mustard"
+                  className="inline-block py-1.5 hover:text-tattoo-mustard"
                 >
                   {t.footer.contactPhone}
                 </a>
@@ -87,26 +87,26 @@ export async function Footer() {
                 so the whole block reads as one. */}
             <SocialLinks />
 
-            <ul className="mt-10 flex flex-wrap gap-x-5 gap-y-2 font-mono text-[10px] uppercase tracking-[0.22em] text-cream/55">
-              <li><Link href={localizedHref("/#cookbook", locale)} className="hover:text-tattoo-mustard">{t.footer.sitemapKookboek}</Link></li>
-              <li><Link href={localizedHref("/the-table", locale)} className="hover:text-tattoo-mustard">{t.nav.theTable}</Link></li>
-              <li><Link href={localizedHref("/#events", locale)} className="hover:text-tattoo-mustard">{t.footer.sitemapEvents}</Link></li>
-              <li><Link href={localizedHref("/#contact", locale)} className="hover:text-tattoo-mustard">{t.footer.sitemapContact}</Link></li>
-              <li><Link href={localizedHref("/#about", locale)} className="hover:text-tattoo-mustard">{t.footer.sitemapAbout}</Link></li>
-              <li><Link href={localizedHref("/reviews", locale)} className="hover:text-tattoo-mustard">{t.reviews.footerLink}</Link></li>
+            <ul className="mt-10 flex flex-wrap gap-x-5 gap-y-1 font-mono text-[10px] uppercase tracking-[0.22em] text-cream/70">
+              <li><Link href={localizedHref("/#cookbook", locale)} className="inline-block py-1.5 hover:text-tattoo-mustard">{t.footer.sitemapKookboek}</Link></li>
+              <li><Link href={localizedHref("/the-table", locale)} className="inline-block py-1.5 hover:text-tattoo-mustard">{t.nav.theTable}</Link></li>
+              <li><Link href={localizedHref("/#events", locale)} className="inline-block py-1.5 hover:text-tattoo-mustard">{t.footer.sitemapEvents}</Link></li>
+              <li><Link href={localizedHref("/#contact", locale)} className="inline-block py-1.5 hover:text-tattoo-mustard">{t.footer.sitemapContact}</Link></li>
+              <li><Link href={localizedHref("/#about", locale)} className="inline-block py-1.5 hover:text-tattoo-mustard">{t.footer.sitemapAbout}</Link></li>
+              <li><Link href={localizedHref("/reviews", locale)} className="inline-block py-1.5 hover:text-tattoo-mustard">{t.reviews.footerLink}</Link></li>
             </ul>
 
             {/* Service-area links: crawl path + user shortcut to the
                 "private chef in [place]" landing pages. */}
-            <p className="mt-8 font-mono text-[10px] uppercase tracking-[0.22em] text-cream/40">
+            <p className="mt-8 font-mono text-[10px] uppercase tracking-[0.22em] text-cream/70">
               {t.areas.whereICook}
             </p>
-            <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 font-mono text-[10px] uppercase tracking-[0.22em] text-cream/55">
+            <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-1 font-mono text-[10px] uppercase tracking-[0.22em] text-cream/70">
               {getAreas(locale).map((a) => (
                 <li key={a.slug}>
                   <Link
                     href={localizedHref(`/private-chef/${a.slug}`, locale)}
-                    className="hover:text-tattoo-mustard"
+                    className="inline-block py-1.5 hover:text-tattoo-mustard"
                   >
                     {a.name}
                   </Link>
@@ -116,7 +116,7 @@ export async function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-cream/15 pt-6 font-mono text-[10px] uppercase tracking-[0.22em] text-cream/45 md:flex-row md:items-center">
+        <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-cream/15 pt-6 font-mono text-[10px] uppercase tracking-[0.22em] text-cream/70 md:flex-row md:items-center">
           <p>© {year} TOORN at table · {t.footer.copyright}</p>
           <ul className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <li>

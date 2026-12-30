@@ -141,7 +141,7 @@ function FieldLabel({
     <div className="flex items-baseline justify-between">
       <label
         htmlFor={htmlFor}
-        className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55"
+        className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70"
       >
         {children}
       </label>
@@ -155,7 +155,7 @@ function FieldLabel({
 }
 
 function inputClass(error?: string) {
-  return `mt-2 w-full border-b bg-transparent pb-2 font-serif text-ink placeholder:text-ink/30 focus:outline-none focus:border-ink focus-visible:rounded-[2px] focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream ${
+  return `mt-2 w-full border-b bg-transparent pb-2 font-serif text-ink placeholder:text-ink/70 focus:outline-none focus:border-ink focus-visible:rounded-[2px] focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream ${
     error ? "border-tattoo-red" : "border-ink/25"
   }`;
 }
@@ -405,7 +405,7 @@ function BookingFormInner() {
           </p>
         )}
 
-        <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/40">
+        <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
           {t.contact.form.privacyNote}
         </p>
       </div>
@@ -417,7 +417,7 @@ export function BookingForm() {
   return (
     <Suspense
       fallback={
-        <div className="font-serif italic text-ink/40" style={{ fontSize: 17 }}>
+        <div className="font-serif italic text-ink/70" style={{ fontSize: 17 }}>
           …
         </div>
       }

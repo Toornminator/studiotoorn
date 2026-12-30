@@ -62,7 +62,7 @@ function slugify(s: string) {
 }
 
 function inputClass(error?: string) {
-  return `mt-2 w-full border-b bg-transparent pb-2 font-serif text-ink placeholder:text-ink/30 focus:outline-none focus:border-ink focus-visible:rounded-[2px] focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream ${
+  return `mt-2 w-full border-b bg-transparent pb-2 font-serif text-ink placeholder:text-ink/70 focus:outline-none focus:border-ink focus-visible:rounded-[2px] focus-visible:ring-2 focus-visible:ring-tattoo-red focus-visible:ring-offset-2 focus-visible:ring-offset-cream ${
     error ? "border-tattoo-red" : "border-ink/25"
   }`;
 }
@@ -80,7 +80,7 @@ function FieldLabel({
     <div className="flex items-baseline justify-between gap-4">
       <label
         htmlFor={htmlFor}
-        className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55"
+        className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70"
       >
         {children}
       </label>
@@ -380,7 +380,7 @@ export function ReviewForm() {
 
       {/* Stars first: it's the question everyone answers before thinking. */}
       <fieldset>
-        <legend className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55">
+        <legend className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70">
           {copy.ratingLabel}
         </legend>
         <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3">
@@ -445,7 +445,7 @@ export function ReviewForm() {
             className={inputClass(errors.name)}
             style={{ fontSize: 18 }}
           />
-          <p className="mt-2 font-serif italic text-ink/50" style={{ fontSize: 14 }}>
+          <p className="mt-2 font-serif italic text-ink/70" style={{ fontSize: 14 }}>
             {copy.nameHint}
           </p>
         </div>
@@ -463,7 +463,7 @@ export function ReviewForm() {
             className={inputClass(errors.email)}
             style={{ fontSize: 18 }}
           />
-          <p className="mt-2 font-serif italic text-ink/50" style={{ fontSize: 14 }}>
+          <p className="mt-2 font-serif italic text-ink/70" style={{ fontSize: 14 }}>
             {copy.emailHint}
           </p>
         </div>
@@ -533,9 +533,9 @@ export function ReviewForm() {
       {/* Photos: each one develops into a polaroid in place. */}
       <div>
         <div className="flex items-baseline justify-between gap-4">
-          <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55">
+          <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70">
             {copy.photosLabel}
-            <span className="ml-2 text-ink/30">· {photos.length}/{MAX_PHOTOS}</span>
+            <span className="ml-2 text-ink/70">· {photos.length}/{MAX_PHOTOS}</span>
           </p>
           {errors.photos && (
             <span role="alert" className="text-right font-mono text-[10px] uppercase tracking-[0.18em] text-tattoo-red">
@@ -543,7 +543,7 @@ export function ReviewForm() {
             </span>
           )}
         </div>
-        <p className="mt-2 max-w-xl font-serif italic text-ink/55" style={{ fontSize: 15 }}>
+        <p className="mt-2 max-w-xl font-serif italic text-ink/70" style={{ fontSize: 15 }}>
           {copy.photosHint}
         </p>
 
@@ -567,13 +567,13 @@ export function ReviewForm() {
                     className="flex w-full items-center justify-center bg-cream-warm shadow-[0_10px_26px_-12px_rgba(20,16,12,0.45)]"
                     style={{ aspectRatio: "88 / 107" }}
                   >
-                    <span className="animate-pulse font-hand text-ink/50" style={{ fontSize: 18 }}>
+                    <span className="animate-pulse font-hand text-ink/70" style={{ fontSize: 18 }}>
                       {copy.processing}
                     </span>
                   </div>
                 )}
                 {p.url && p.status === "processing" && (
-                  <span className="absolute inset-x-0 bottom-3 text-center font-mono text-[9px] uppercase tracking-[0.24em] text-ink/45">
+                  <span className="absolute inset-x-0 bottom-3 text-center font-mono text-[9px] uppercase tracking-[0.24em] text-ink/70">
                     {copy.processing}
                   </span>
                 )}
@@ -601,7 +601,7 @@ export function ReviewForm() {
                   onChange={(e) => onCaption(p.id, e.target.value)}
                   maxLength={MAX_CAPTION}
                   placeholder={copy.captionPlaceholder}
-                  className="w-full border-b border-ink/25 bg-transparent pb-1 text-center font-hand text-tattoo-red placeholder:text-ink/30 focus:border-ink focus:outline-none"
+                  className="w-full border-b border-ink/25 bg-transparent pb-1 text-center font-hand text-tattoo-red placeholder:text-ink/70 focus:border-ink focus:outline-none"
                   style={{ fontSize: 18 }}
                 />
               </div>
@@ -627,7 +627,7 @@ export function ReviewForm() {
                 />
                 <span
                   aria-hidden
-                  className="font-display leading-none text-ink/35 transition-colors group-hover:text-tattoo-red"
+                  className="font-display leading-none text-ink/70 transition-colors group-hover:text-tattoo-red"
                   style={{ fontSize: 56 }}
                 >
                   +
@@ -635,7 +635,7 @@ export function ReviewForm() {
                 <span className="font-hand text-ink/70" style={{ fontSize: 20 }}>
                   {copy.addPhoto}
                 </span>
-                <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-ink/40">
+                <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-ink/70">
                   {copy.addPhotoSub}
                 </span>
               </label>

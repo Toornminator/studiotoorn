@@ -254,7 +254,7 @@ export function CookbookAppPanel({ offlineUrls }: { offlineUrls: string[] }) {
           // No service worker yet (first visit, or unsupported browser):
           // the panel still explains the feature without a dead button.
           <p
-            className="mt-6 font-mono text-[10px] uppercase tracking-[0.24em] text-ink/40"
+            className="mt-6 font-mono text-[10px] uppercase tracking-[0.24em] text-ink/70"
             aria-hidden
           >
             ···

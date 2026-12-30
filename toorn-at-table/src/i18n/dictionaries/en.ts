@@ -24,7 +24,9 @@ export const en: Dictionary = {
     label: "Language",
   },
   hero: {
-    establishedLine: "Private chef · Costa del Sol · Est. 2023",
+    establishedLine: "Private chef · Marbella & Costa del Sol",
+    ctaPlan: "Plan your evening",
+    ctaMarbella: "Private chef Marbella: prices",
     tagline:
       "An eye for light. Years in uniform. A Michelin kitchen for the precision. One table in the sun, and that's it.",
     handwrittenNote: "real food, by hand, to your table",

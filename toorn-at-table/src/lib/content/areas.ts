@@ -1,4 +1,5 @@
 import { areas, type AreaContent } from "@/content/areas";
+import { ownPricing } from "@/content/pricing";
 import type { Locale } from "@/i18n/config";
 import { pick, pickParagraphs } from "./i18n";
 
@@ -35,6 +36,18 @@ function flatten(area: AreaContent, locale: Locale): Area {
       a: pick(f.a, locale),
     })),
   };
+}
+
+/** Nick's own from-price as a sentence, or null while it is not set. */
+export function ownPriceLine(locale: Locale): string | null {
+  const { fromPerGuestEur: price, minimumGuests: min } = ownPricing;
+  if (price === null) return null;
+  const line = {
+    en: `TOORN at table: from €${price} per guest${min ? `, from ${min} guests` : ""}.`,
+    es: `TOORN at table: desde ${price} € por persona${min ? `, a partir de ${min} comensales` : ""}.`,
+    nl: `TOORN at table: vanaf € ${price} per persoon${min ? `, vanaf ${min} gasten` : ""}.`,
+  };
+  return line[locale];
 }
 
 export function getAreaSlugs(): string[] {

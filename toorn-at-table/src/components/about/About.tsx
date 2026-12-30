@@ -72,7 +72,7 @@ export async function About() {
             <p>{t.about.body3}</p>
           </div>
 
-          <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 font-mono text-[11px] uppercase tracking-[0.25em] text-ink/60">
+          <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 font-mono text-[11px] uppercase tracking-[0.25em] text-ink/70">
             <span>{t.about.chip1}</span>
             <span aria-hidden className="text-ink/30">·</span>
             <span>{t.about.chip2}</span>

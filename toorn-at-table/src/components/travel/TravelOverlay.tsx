@@ -66,8 +66,8 @@ export function TravelOverlay({
 
         <p className="font-mono text-[10px] uppercase tracking-[0.32em] text-tattoo-red">
           {t.travel.overlayEyebrow}
-          {location.country && <span className="text-ink/40"> · {location.country}</span>}
-          {location.year && <span className="text-ink/40"> · {location.year}</span>}
+          {location.country && <span className="text-ink/70"> · {location.country}</span>}
+          {location.year && <span className="text-ink/70"> · {location.year}</span>}
         </p>
 
         <h2
@@ -109,7 +109,7 @@ export function TravelOverlay({
 
         {!location.intro && !location.body && (
           <p
-            className="mt-10 max-w-2xl font-serif italic text-ink/55"
+            className="mt-10 max-w-2xl font-serif italic text-ink/70"
             style={{ fontSize: 18, lineHeight: 1.5 }}
           >
             {t.travel.overlayPlaceholder}

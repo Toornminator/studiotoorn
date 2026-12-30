@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   AnimatePresence,
   motion,
@@ -15,8 +16,12 @@ import {
 import { useLocale, useT } from "@/i18n/client";
 import { localizedHref } from "@/i18n/config";
 import type { Recipe, RecipeCategory } from "@/lib/types";
-import { RecipeOverlay } from "./RecipeOverlay";
-import { useRecipeOverlay } from "./useRecipeOverlay";
+
+/** Only what the menu shows; full recipes would ship ~400 KB of props. */
+export type MenuDish = Pick<
+  Recipe,
+  "slug" | "title" | "category" | "heroImage" | "prepMinutes" | "cookMinutes"
+>;
 
 /**
  * The home-page cookbook, set as a restaurant menu card instead of a wall
@@ -31,8 +36,8 @@ import { useRecipeOverlay } from "./useRecipeOverlay";
  * the eye stays on the line you're reading.
  * Touch: no hover to lean on, so each line carries a small thumbnail.
  *
- * A click opens the same quick-view overlay (and ?recipe= deep link) as
- * the /cookbook index; modified clicks fall through to the recipe page.
+ * A click goes to the dish's own page (its photo morphs along where the
+ * browser supports it). Old ?recipe= links are forwarded there too.
  */
 
 const COURSE_ORDER: RecipeCategory[] = ["borrel", "voor", "hoofd", "bij", "dessert", "basis"];
@@ -61,13 +66,19 @@ const leaderVariants: Variants = {
   visible: { scaleX: 1, transition: { duration: 0.9, ease: EASE, delay: 0.15 } },
 };
 
-export function RecipeMenu({ recipes }: { recipes: Recipe[] }) {
+export function RecipeMenu({ recipes }: { recipes: MenuDish[] }) {
   const t = useT();
   const locale = useLocale();
   const reduce = useReducedMotion() ?? false;
-  const { openRecipe, open, close } = useRecipeOverlay(recipes);
 
-  const [hovered, setHovered] = useState<Recipe | null>(null);
+  useEffect(() => {
+    const slug = new URLSearchParams(window.location.search).get("recipe");
+    if (slug && recipes.some((r) => r.slug === slug)) {
+      window.location.replace(localizedHref(`/recipes/${slug}`, locale));
+    }
+  }, [recipes, locale]);
+
+  const [hovered, setHovered] = useState<MenuDish | null>(null);
   // Photos are only fetched for dishes the visitor has actually pointed at.
   const [seen, setSeen] = useState<Set<string>>(() => new Set());
 
@@ -100,7 +111,7 @@ export function RecipeMenu({ recipes }: { recipes: Recipe[] }) {
       first: 1 + all.slice(0, gi).reduce((n, prev) => n + prev.items.length, 0),
     }));
 
-  const point = (r: Recipe) => {
+  const point = (r: MenuDish) => {
     setHovered(r);
     if (r.heroImage && !seen.has(r.slug)) setSeen((s) => new Set(s).add(r.slug));
   };
@@ -140,19 +151,15 @@ export function RecipeMenu({ recipes }: { recipes: Recipe[] }) {
                 const time = formatMinutes(r.prepMinutes, r.cookMinutes);
                 return (
                   <motion.li key={r.slug} variants={rowVariants} className="break-inside-avoid">
-                    <a
+                    <Link
                       href={localizedHref(`/recipes/${r.slug}`, locale)}
-                      onClick={(e) => {
-                        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
-                        e.preventDefault();
-                        open(r.slug);
-                      }}
+                      prefetch={false}
                       onPointerEnter={(e) => e.pointerType === "mouse" && point(r)}
                       onFocus={() => point(r)}
                       onBlur={() => setHovered(null)}
                       className="group flex items-end gap-3 py-2.5 transition-opacity duration-300 focus-visible:outline-none pointer-fine:group-hover/menu:opacity-40 pointer-fine:hover:!opacity-100"
                     >
-                      <span className="w-6 shrink-0 pb-[3px] font-mono text-[10px] tabular-nums text-ink/35">
+                      <span className="w-6 shrink-0 pb-[3px] font-mono text-[10px] tabular-nums text-ink/70">
                         {String(index).padStart(2, "0")}
                       </span>
                       {r.heroImage && (
@@ -178,10 +185,10 @@ export function RecipeMenu({ recipes }: { recipes: Recipe[] }) {
                         variants={leaderVariants}
                         className="mb-[6px] min-w-6 flex-1 origin-left border-b border-dotted border-ink/35"
                       />
-                      <span className="shrink-0 pb-[3px] font-mono text-[10px] uppercase tracking-[0.18em] text-ink/55">
+                      <span className="shrink-0 pb-[3px] font-mono text-[10px] uppercase tracking-[0.18em] text-ink/70">
                         {time ?? ""}
                       </span>
-                    </a>
+                    </Link>
                   </motion.li>
                 );
               })}
@@ -191,7 +198,7 @@ export function RecipeMenu({ recipes }: { recipes: Recipe[] }) {
       </div>
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.26em]">
-        <span className="text-ink/45">
+        <span className="text-ink/70">
           {recipes.length} {t.cookbook.resultsMany}
         </span>
         <a
@@ -281,10 +288,6 @@ export function RecipeMenu({ recipes }: { recipes: Recipe[] }) {
           </motion.div>
         </motion.div>
       )}
-
-      <AnimatePresence>
-        {openRecipe && <RecipeOverlay recipe={openRecipe} onClose={close} />}
-      </AnimatePresence>
     </div>
   );
 }

@@ -53,7 +53,11 @@ export function ContactNudge() {
   // pinned over the star rating only gets in the way there. /beheer is
   // Nick's own desk, so no sales pitch there either.
   const route = stripLocalePrefix(usePathname());
-  const onReviews = route === "/reviews" || route.startsWith("/beheer");
+  // The area and tasting-menu pages carry their own buttons; on a phone the
+  // balloon would sit on top of the prices people came for.
+  const quiet = ["/reviews", "/beheer", "/private-chef", "/tasting-menu"].some((p) =>
+    route.startsWith(p),
+  );
 
   useEffect(() => {
     if (recentlyDismissed()) return;
@@ -114,7 +118,7 @@ export function ContactNudge() {
 
   return (
     <AnimatePresence>
-      {show && !onReviews && (
+      {show && !quiet && (
         <motion.div
           className="pointer-events-none fixed bottom-4 right-4 z-[300] sm:bottom-6 sm:right-6"
           initial={reduceMotion ? { opacity: 0 } : { opacity: 0, scale: 0.8, y: 12 }}

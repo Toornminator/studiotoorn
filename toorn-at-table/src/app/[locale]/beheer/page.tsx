@@ -70,7 +70,7 @@ export default async function BeheerPage({ params, searchParams }: Props) {
     return (
       <Shell>
         <form action={loginAction} className="mt-10 flex max-w-sm flex-col gap-4">
-          <label htmlFor="beheer-pw" className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/60">
+          <label htmlFor="beheer-pw" className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70">
             Wachtwoord
           </label>
           <input
@@ -113,7 +113,7 @@ export default async function BeheerPage({ params, searchParams }: Props) {
       count={pending.length}
       logout={
         <form action={logoutAction}>
-          <button className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/50 hover:text-tattoo-red">
+          <button className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70 hover:text-tattoo-red">
             Uitloggen
           </button>
         </form>
@@ -146,7 +146,7 @@ export default async function BeheerPage({ params, searchParams }: Props) {
       {fout === "github" && <Notice tone="red">GitHub-token ontbreekt, dus publiceren kan nog niet.</Notice>}
 
       {pending.length === 0 ? (
-        <p className="mt-12 font-serif italic text-ink/60" style={{ fontSize: 19 }}>
+        <p className="mt-12 font-serif italic text-ink/70" style={{ fontSize: 19 }}>
           Niets te keuren. Alle gasten zijn gezien.
         </p>
       ) : (
@@ -161,7 +161,7 @@ export default async function BeheerPage({ params, searchParams }: Props) {
 
       {approved.length > 0 && (
         <section className="mt-20 border-t border-ink/15 pt-8">
-          <h2 className="font-mono text-[10px] uppercase tracking-[0.32em] text-ink/55">
+          <h2 className="font-mono text-[10px] uppercase tracking-[0.32em] text-ink/70">
             Laatst gepubliceerd
           </h2>
           <ul className="mt-4 divide-y divide-ink/10">
@@ -170,7 +170,7 @@ export default async function BeheerPage({ params, searchParams }: Props) {
                 <span className="font-serif text-ink" style={{ fontSize: 17 }}>
                   {a.author} <span className="text-tattoo-mustard">{"★".repeat(a.rating)}</span>
                 </span>
-                <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-ink/50">
+                <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-ink/70">
                   {fmtStamp(a.approvedAt)} ·{" "}
                   <a href={a.commitUrl} target="_blank" rel="noopener noreferrer" className="hover:text-tattoo-red">
                     commit
@@ -199,7 +199,7 @@ function PendingCard({ review: p }: { review: PendingReview }) {
           {"★".repeat(p.rating)}
           <span className="opacity-30">{"★".repeat(5 - p.rating)}</span>
         </span>
-        <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/50">
+        <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">
           Binnen {fmtStamp(p.receivedAt)} · {LANG[p.locale]}
         </span>
       </div>
@@ -208,9 +208,9 @@ function PendingCard({ review: p }: { review: PendingReview }) {
         {p.name}
       </h2>
       {meta.length > 0 && (
-        <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/60">{meta.join(" · ")}</p>
+        <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/70">{meta.join(" · ")}</p>
       )}
-      <p className="mt-1 font-serif text-ink/60" style={{ fontSize: 15 }}>
+      <p className="mt-1 font-serif text-ink/70" style={{ fontSize: 15 }}>
         <a href={`mailto:${p.email}`} className="underline decoration-ink/25 underline-offset-2 hover:text-tattoo-red">
           {p.email}
         </a>{" "}
@@ -229,7 +229,7 @@ function PendingCard({ review: p }: { review: PendingReview }) {
         <input type="hidden" name="id" value={p.id} />
         {p.photoNumbers.length > 0 && (
           <fieldset>
-            <legend className="font-mono text-[10px] uppercase tracking-[0.26em] text-ink/55">
+            <legend className="font-mono text-[10px] uppercase tracking-[0.26em] text-ink/70">
               Polaroids (vinkje uit = niet publiceren)
             </legend>
             <div className="mt-4 flex flex-wrap gap-5">
@@ -244,7 +244,7 @@ function PendingCard({ review: p }: { review: PendingReview }) {
                     className="h-auto w-full shadow-[0_8px_20px_-10px_rgba(20,16,12,0.55)] transition-opacity group-has-[input:not(:checked)]:opacity-35"
                     style={{ transform: `rotate(${ROTATIONS[i] ?? 0}deg)` }}
                   />
-                  <span className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-ink/60">
+                  <span className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-ink/70">
                     <input type="checkbox" name={`keep${n}`} defaultChecked className="accent-tattoo-red" />
                     Op de site
                   </span>

@@ -132,7 +132,7 @@ section[id] {
    visitor who already saw the curtain this session (`preloader-skip` is
    set by an inline script in <head> before first paint). */
 :root {
-  --intro: 1.2s;
+  --intro: 0.55s;
 }
 
 .preloader-skip {
@@ -144,7 +144,7 @@ section[id] {
 }
 
 [data-preloader] {
-  animation: preloader-lift 0.95s cubic-bezier(0.16, 1, 0.3, 1) 1.4s forwards;
+  animation: preloader-lift 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.7s forwards;
 }
 
 @keyframes preloader-lift {
@@ -183,6 +183,12 @@ section[id] {
 }
 
 /* The red second ink pass, landing a hair off register. */
+/* Drawn from a data attribute so the word is not in the DOM twice: search
+   engines and AI read the h1 as text, and "TOORNTOORN" helps nobody. */
+.hero-misreg::before {
+  content: attr(data-ink);
+}
+
 .hero-misreg {
   animation: hero-misreg 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
@@ -215,8 +221,8 @@ section[id] {
 
 @media (prefers-reduced-motion: reduce) {
   [data-preloader] {
-    animation-duration: 0.5s;
-    animation-delay: 0.8s;
+    animation-duration: 0.3s;
+    animation-delay: 0.4s;
   }
   .hero-press,
   .hero-rise {

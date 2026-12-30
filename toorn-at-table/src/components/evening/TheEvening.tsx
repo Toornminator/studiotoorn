@@ -94,7 +94,7 @@ export async function TheEvening({ recipes }: { recipes: Recipe[] }) {
           <div className="md:col-span-7">
             <Reveal
               as="p"
-              className="font-mono text-[10px] uppercase tracking-[0.32em] text-cream/45"
+              className="font-mono text-[10px] uppercase tracking-[0.32em] text-cream/70"
             >
               {copy.flowHeading}
             </Reveal>
@@ -151,7 +151,7 @@ export async function TheEvening({ recipes }: { recipes: Recipe[] }) {
                     <span className="font-display text-ink" style={{ fontSize: 22 }}>
                       {copy.menuHeading}
                     </span>
-                    <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/45">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/70">
                       TOORN
                     </span>
                   </figcaption>
@@ -170,7 +170,7 @@ export async function TheEvening({ recipes }: { recipes: Recipe[] }) {
                         </p>
                         {dish.intro && (
                           <p
-                            className="mt-1.5 font-serif italic text-ink/60"
+                            className="mt-1.5 font-serif italic text-ink/70"
                             style={{ fontSize: 14, lineHeight: 1.45 }}
                           >
                             {dish.intro}
@@ -180,7 +180,7 @@ export async function TheEvening({ recipes }: { recipes: Recipe[] }) {
                     ))}
                   </ul>
 
-                  <p className="mt-5 border-t border-ink/15 pt-5 font-serif text-ink/55" style={{ fontSize: 13.5, lineHeight: 1.5 }}>
+                  <p className="mt-5 border-t border-ink/15 pt-5 font-serif text-ink/70" style={{ fontSize: 13.5, lineHeight: 1.5 }}>
                     {copy.menuNote}
                   </p>
 
