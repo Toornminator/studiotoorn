@@ -224,6 +224,7 @@ export type Dictionary = {
     title: string;
     intro: string;
     directEyebrow: string;
+    directPhone: string;
     directWhatsApp: string;
     directBase: string;
     baseValue: string;

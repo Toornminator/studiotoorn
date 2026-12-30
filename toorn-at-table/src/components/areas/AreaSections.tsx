@@ -48,6 +48,10 @@ export function AreaActions({ locale }: { locale: Locale }) {
       </div>
       <p className="mt-4 font-serif italic text-ink/70" style={{ fontSize: 16 }}>
         {guideCopy.replyNote[locale]}
+        {" · "}
+        <a href="tel:+34607143631" className="inline-block whitespace-nowrap py-1.5 text-ink underline decoration-ink/30 underline-offset-4 hover:text-tattoo-red">
+          +34 607 143 631
+        </a>
       </p>
     </div>
   );

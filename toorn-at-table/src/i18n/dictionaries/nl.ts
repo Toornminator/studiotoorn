@@ -63,7 +63,7 @@ export const nl: Dictionary = {
     eyebrow: "Diensten · Wat je kunt boeken",
     title: "Vier manieren om aan tafel te zitten.",
     intro:
-      "Geen vaste tarieven. Alles op maat. Hieronder de vorm; de invulling bespreken we samen.",
+      "Privédiners vanaf € 185 per persoon, inclusief boodschappen. Alles op maat. Hieronder de vorm; de invulling bespreken we samen.",
     cards: {
       privateDinner: {
         eyebrow: "Aan jouw tafel",
@@ -240,6 +240,7 @@ export const nl: Dictionary = {
     intro:
       "Een private dinner aan huis. Een villa-week. Een verjaardag. Iets heel anders. Alles past, als de tafel maar belangrijk is. Hoe meer je me vertelt, hoe scherper het eerste voorstel.",
     directEyebrow: "Direct",
+    directPhone: "Telefoon",
     directWhatsApp: "WhatsApp",
     directBase: "Basis",
     baseValue: "Costa del Sol, Spanje",
@@ -276,7 +277,7 @@ export const nl: Dictionary = {
         guestsRange: "Vul een getal tussen 1 en 200 in.",
         dateInvalid: "Geen geldige datum.",
         backendDown:
-          "Het versturen lukte niet automatisch. Kun je me direct mailen op info@studiotoorn.com of bellen op +31 6 14 41 21 02?",
+          "Het versturen lukte niet automatisch. Kun je me direct mailen op info@studiotoorn.com of bellen op +34 607 143 631?",
       },
       success:
         "Bedankt. Je aanvraag is binnen. Ik reageer binnen 24 uur. Check intussen je inbox voor de bevestiging.",
@@ -312,7 +313,7 @@ export const nl: Dictionary = {
     brandLine1: "Private chef",
     brandLine2: "Costa del Sol",
     contactEmail: "info@studiotoorn.com",
-    contactPhone: "+31 6 14 41 21 02",
+    contactPhone: "+34 607 143 631",
     sitemapKookboek: "Kookboek",
     sitemapEvents: "Events",
     sitemapContact: "Contact",
@@ -419,7 +420,7 @@ export const nl: Dictionary = {
     items: [
       {
         q: "Wat kost het?",
-        a: "Alles is op maat, dus er is geen vaste prijslijst. Vertel me de vorm van je avond en ik stuur binnen een dag een eerste voorstel, met een prijs. Daarna geen verrassingen.",
+        a: "Een privédiner begint bij € 185 per persoon, en de boodschappen zitten er altijd bij in. Alles is op maat, dus de gangen en de ingrediënten bepalen het uiteindelijke bedrag. Vertel me de vorm van je avond en ik stuur binnen een dag een eerste voorstel, met een prijs. Daarna geen verrassingen.",
       },
       {
         q: "Waar kook je?",
@@ -639,7 +640,7 @@ export const nl: Dictionary = {
       {
         heading: "Wie achter deze site zit",
         body: [
-          "TOORN at table wordt gerund door Nick Toorn, werkzaam als private chef vanaf de Costa del Sol, Spanje. Voor elke privacyvraag of -verzoek kun je me bereiken op info@studiotoorn.com of via WhatsApp op +31 6 14412102.",
+          "TOORN at table wordt gerund door Nick Toorn, werkzaam als private chef vanaf de Costa del Sol, Spanje. Voor elke privacyvraag of -verzoek kun je me bereiken op info@studiotoorn.com of telefonisch op +34 607 143 631.",
           "Ik ben de verwerkingsverantwoordelijke voor alles wat hieronder staat.",
         ],
       },
@@ -690,7 +691,7 @@ export const nl: Dictionary = {
       },
     ],
     contactNote:
-      "Vragen over iets hierboven? Mail info@studiotoorn.com of stuur een bericht naar +31 6 14412102.",
+      "Vragen over iets hierboven? Mail info@studiotoorn.com of bel +34 607 143 631.",
   },
   terms: {
     eyebrow: "Voorwaarden",
@@ -702,7 +703,7 @@ export const nl: Dictionary = {
       {
         heading: "De dienst",
         body: [
-          "Ik ben Nick Toorn, werkzaam als private chef vanaf de Costa del Sol. Ik kook private dinners bij jou thuis of in een villa, langere weken op locatie, kleine workshops, en de open-inschrijving events die ik zelf organiseer. Alles is op maat. Geen vast menu en geen vaste prijslijst.",
+          "Ik ben Nick Toorn, werkzaam als private chef vanaf de Costa del Sol. Ik kook private dinners bij jou thuis of in een villa, langere weken op locatie, kleine workshops, en de open-inschrijving events die ik zelf organiseer. Alles is op maat. Er is geen vast menu. Een privédiner begint bij € 185 per persoon, inclusief boodschappen; in het schriftelijke voorstel staat de exacte prijs.",
         ],
       },
       {
@@ -754,6 +755,6 @@ export const nl: Dictionary = {
       },
     ],
     contactNote:
-      "Iets hier dat duidelijker mag? Mail info@studiotoorn.com of stuur een bericht naar +31 6 14412102 en ik leg het uit.",
+      "Iets hier dat duidelijker mag? Mail info@studiotoorn.com of bel +34 607 143 631 en ik leg het uit.",
   },
 };

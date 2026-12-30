@@ -72,13 +72,18 @@ export async function Footer() {
                 </a>
               </li>
               <li>
+                <a href="tel:+34607143631" className="inline-block py-1.5 hover:text-tattoo-mustard">
+                  {t.footer.contactPhone}
+                </a>
+              </li>
+              <li>
                 <a
                   href="https://wa.me/31614412102"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-block py-1.5 hover:text-tattoo-mustard"
                 >
-                  {t.footer.contactPhone}
+                  WhatsApp
                 </a>
               </li>
             </ul>

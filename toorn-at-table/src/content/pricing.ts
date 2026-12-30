@@ -1,15 +1,17 @@
 /**
- * Nick's own starting price. Leave `null` until he has given the number:
- * the site never shows a guessed price. Once `fromPerGuestEur` is set, the
- * Marbella page shows it above the market table, the cost FAQ leads with
- * it and the Service schema carries a matching offer.
+ * Nick's own starting price, given by him on 30 December 2026: from 185 euro
+ * per guest, groceries always included. `null` hides it. It drives the line
+ * above the market table, the Service schema and the offer on the home page.
+ * The same number is also written out in the copy: areas.ts and
+ * area-guide.ts, the dictionaries (services, FAQ, terms) and llms.txt.
+ * Change it there too.
  */
 export const ownPricing: {
   fromPerGuestEur: number | null;
   /** Smallest group that price applies to. */
   minimumGuests: number | null;
 } = {
-  fromPerGuestEur: null,
+  fromPerGuestEur: 185,
   minimumGuests: null,
 };
 

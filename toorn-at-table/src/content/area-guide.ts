@@ -52,9 +52,9 @@ export const guideCopy = {
     "Marktprijzen, niet de mijne. Overgenomen van de gepubliceerde prijspagina's van Take a Chef en drie chefs in Marbella op 30 december 2026. Prijzen veranderen, dus controleer ze voor je vergelijkt.",
   ),
   priceMine: tr(
-    "With me the price follows three things: how many people sit down, how many courses you want, and what we put on the plate. You get one written proposal within 24 hours, and it says exactly what is in it.",
-    "Conmigo el precio depende de tres cosas: cuántos os sentáis, cuántos pases queréis y qué ponemos en el plato. Recibes una propuesta por escrito en 24 horas, y dice exactamente qué incluye.",
-    "Bij mij hangt de prijs af van drie dingen: met hoeveel mensen je aan tafel zit, hoeveel gangen je wilt en wat we op het bord leggen. Je krijgt binnen 24 uur één voorstel op papier, en daarin staat precies wat erbij zit.",
+    "With me it starts at €185 per guest, and the groceries are always in that price. Where it ends up depends on how many people sit down, how many courses you want and what we put on the plate. You get one written proposal within 24 hours, and it says exactly what is in it.",
+    "Conmigo empieza en 185 € por persona, y la compra siempre está incluida en ese precio. El total depende de cuántos os sentáis, cuántos pases queréis y qué ponemos en el plato. Recibes una propuesta por escrito en 24 horas, y dice exactamente qué incluye.",
+    "Bij mij begint het bij € 185 per persoon, en de boodschappen zitten daar altijd bij in. Waar het uitkomt, hangt af van met hoeveel mensen je aan tafel zit, hoeveel gangen je wilt en wat we op het bord leggen. Je krijgt binnen 24 uur één voorstel op papier, en daarin staat precies wat erbij zit.",
   ),
   occasionsTitle: tr("What people book a private chef for", "Para qué se reserva un chef privado", "Waarvoor mensen een privéchef boeken"),
   menuTitle: tr("A sample menu", "Un menú de ejemplo", "Een voorbeeldmenu"),
@@ -76,9 +76,9 @@ export const practical: { label: LocalisedString; value: LocalisedString }[] = [
   {
     label: tr("Included", "Incluido", "Inbegrepen"),
     value: tr(
-      "Menu design, shopping that morning, cooking in your kitchen, serving course by course and the full clean-up.",
-      "Diseño del menú, compra esa misma mañana, cocinar en tu cocina, servir pase a pase y la limpieza completa.",
-      "Menu-ontwerp, boodschappen die ochtend, koken in jouw keuken, uitserveren gang voor gang en de volledige schoonmaak.",
+      "Menu design, all the groceries, bought that morning, cooking in your kitchen, serving course by course and the full clean-up.",
+      "Diseño del menú, toda la compra, hecha esa misma mañana, cocinar en tu cocina, servir pase a pase y la limpieza completa.",
+      "Menu-ontwerp, alle boodschappen, die ochtend gehaald, koken in jouw keuken, uitserveren gang voor gang en de volledige schoonmaak.",
     ),
   },
   {

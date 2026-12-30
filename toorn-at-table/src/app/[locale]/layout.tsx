@@ -9,6 +9,7 @@ import { GrainOverlay } from "@/components/layout/GrainOverlay";
 import { NavBar } from "@/components/layout/NavBar";
 import { PaperBackground } from "@/components/layout/PaperBackground";
 import { Preloader } from "@/components/layout/Preloader";
+import { ownPricing } from "@/content/pricing";
 import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { RevealObserver } from "@/components/ui/RevealObserver";
 import { StickerProvider } from "@/components/stickers/StickerProvider";
@@ -134,7 +135,7 @@ const businessJsonLd = {
   url: SITE_URL,
   logo: `${SITE_URL}/icon.png`,
   image: `${SITE_URL}/opengraph-image.png`,
-  telephone: "+31614412102",
+  telephone: "+34607143631",
   email: "info@studiotoorn.com",
   priceRange: "€€€",
   foundingDate: "2023",
@@ -174,7 +175,7 @@ const businessJsonLd = {
   ],
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+31614412102",
+    telephone: "+34607143631",
     contactType: "customer service",
     email: "info@studiotoorn.com",
     availableLanguage: ["English", "Spanish", "Dutch"],
@@ -184,7 +185,13 @@ const businessJsonLd = {
       "@type": "Offer",
       name: "Private dinner",
       description:
-        "A private chef cooking one bespoke menu at your home or villa for an evening.",
+        "A private chef cooking one bespoke menu at your home or villa for an evening. Groceries included.",
+      priceSpecification: {
+        "@type": "UnitPriceSpecification",
+        minPrice: ownPricing.fromPerGuestEur ?? undefined,
+        priceCurrency: "EUR",
+        unitText: "guest",
+      },
     },
     {
       "@type": "Offer",

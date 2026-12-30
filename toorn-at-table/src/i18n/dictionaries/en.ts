@@ -63,7 +63,7 @@ export const en: Dictionary = {
     eyebrow: "Services · What you can book",
     title: "Four ways to sit at the table.",
     intro:
-      "No fixed prices. Everything is bespoke. The shape is below; we'll work out the details together.",
+      "Private dinners from €185 per guest, groceries included. Everything is bespoke. The shape is below; we'll work out the details together.",
     cards: {
       privateDinner: {
         eyebrow: "At your table",
@@ -238,6 +238,7 @@ export const en: Dictionary = {
     intro:
       "A private dinner at home. A villa week. A birthday. Something else entirely. It all fits, as long as the table matters. The more you tell me, the sharper the first proposal.",
     directEyebrow: "Direct",
+    directPhone: "Phone",
     directWhatsApp: "WhatsApp",
     directBase: "Base",
     baseValue: "Costa del Sol, Spain",
@@ -273,7 +274,7 @@ export const en: Dictionary = {
         guestsRange: "Enter a number between 1 and 200.",
         dateInvalid: "That date isn't valid.",
         backendDown:
-          "Couldn't send automatically. Mail me directly at info@studiotoorn.com or WhatsApp +31 6 14 41 21 02.",
+          "Couldn't send automatically. Mail me directly at info@studiotoorn.com or call +34 607 143 631.",
       },
       success:
         "Thank you. Your request is in. I'll reply within 24 hours. Check your inbox for the confirmation.",
@@ -308,7 +309,7 @@ export const en: Dictionary = {
     brandLine1: "Private chef",
     brandLine2: "Costa del Sol",
     contactEmail: "info@studiotoorn.com",
-    contactPhone: "+31 6 14 41 21 02",
+    contactPhone: "+34 607 143 631",
     sitemapKookboek: "Cookbook",
     sitemapEvents: "Events",
     sitemapContact: "Contact",
@@ -415,7 +416,7 @@ export const en: Dictionary = {
     items: [
       {
         q: "What does it cost?",
-        a: "Everything is bespoke, so there's no fixed price list. Tell me the shape of your evening and I send a first proposal, with a price, within a day. No surprises after that.",
+        a: "A private dinner starts at €185 per guest, and the groceries are always included. Everything is bespoke, so the courses and the ingredients set the final number. Tell me the shape of your evening and I send a first proposal, with a price, within a day. No surprises after that.",
       },
       {
         q: "Where do you cook?",
@@ -635,7 +636,7 @@ export const en: Dictionary = {
       {
         heading: "Who's behind this site",
         body: [
-          "TOORN at table is run by Nick Toorn, working as a private chef from the Costa del Sol, Spain. For any privacy question or request you can reach me at info@studiotoorn.com or via WhatsApp on +31 6 14412102.",
+          "TOORN at table is run by Nick Toorn, working as a private chef from the Costa del Sol, Spain. For any privacy question or request you can reach me at info@studiotoorn.com or by phone on +34 607 143 631.",
           "I am the data controller for everything described below.",
         ],
       },
@@ -686,7 +687,7 @@ export const en: Dictionary = {
       },
     ],
     contactNote:
-      "Questions about anything above? Write to info@studiotoorn.com or message +31 6 14412102.",
+      "Questions about anything above? Write to info@studiotoorn.com or call +34 607 143 631.",
   },
   terms: {
     eyebrow: "Terms",
@@ -698,7 +699,7 @@ export const en: Dictionary = {
       {
         heading: "The service",
         body: [
-          "I'm Nick Toorn, working as a private chef from the Costa del Sol. I cook private dinners at your home or villa, longer in-residence weeks, small workshops, and the open-booking dinners I host myself. Everything is bespoke. There is no fixed menu and no fixed price list.",
+          "I'm Nick Toorn, working as a private chef from the Costa del Sol. I cook private dinners at your home or villa, longer in-residence weeks, small workshops, and the open-booking dinners I host myself. Everything is bespoke. There is no fixed menu. A private dinner starts at €185 per guest, groceries included; the written proposal states the exact price.",
         ],
       },
       {
@@ -750,6 +751,6 @@ export const en: Dictionary = {
       },
     ],
     contactNote:
-      "Anything here that needs more clarity? Write to info@studiotoorn.com or message +31 6 14412102 and I'll explain.",
+      "Anything here that needs more clarity? Write to info@studiotoorn.com or call +34 607 143 631 and I'll explain.",
   },
 };

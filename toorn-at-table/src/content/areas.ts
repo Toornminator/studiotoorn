@@ -52,9 +52,9 @@ export const areas: AreaContent[] = [
       nl: "Privéchef in Marbella: prijzen, menu's en boeken",
     },
     metaDescription: {
-      en: "Michelin-trained private chef Nick Toorn cooks at your villa in Marbella. See what a private chef costs, what is included and a sample menu.",
-      es: "Nick Toorn, chef a domicilio con formación Michelin, cocina en tu villa en Marbella. Mira cuánto cuesta, qué incluye y un menú de ejemplo.",
-      nl: "Nederlandse kok aan huis in Marbella: Nick Toorn kookt in jouw villa. Bekijk wat een privéchef kost, wat erbij zit en een voorbeeldmenu.",
+      en: "Michelin-trained private chef Nick Toorn cooks at your villa in Marbella. From €185 per guest, groceries included. See prices and a sample menu.",
+      es: "Nick Toorn, chef a domicilio con formación Michelin, cocina en tu villa en Marbella. Desde 185 € por persona, compra incluida. Mira un menú de ejemplo.",
+      nl: "Nederlandse kok aan huis in Marbella: Nick Toorn kookt in jouw villa. Vanaf € 185 per persoon, inclusief boodschappen. Bekijk een voorbeeldmenu.",
     },
     definition: {
       en: "Nick Toorn is a Michelin-trained private chef who cooks at homes and villas across Marbella and the wider Costa del Sol. He shops the market the same morning, cooks a bespoke menu in your kitchen in full view, and leaves the kitchen cleaner than he found it. Private dinners, villa weeks, hands-on workshops and small events, in English, Spanish or Dutch.",
@@ -83,9 +83,9 @@ export const areas: AreaContent[] = [
           nl: "Wat kost een privéchef in Marbella?",
         },
         a: {
-          en: "Published prices in Marbella run from about €75 to €159 per guest, or €550 to €950 per dinner plus groceries (four providers, checked December 2026). At TOORN at table the price depends on the number of guests, the courses and the ingredients. Send the date and party size and you get a written quote within 24 hours.",
-          es: "Los precios publicados en Marbella van de unos 75 € a 159 € por persona, o de 550 € a 950 € por cena más la compra (cuatro proveedores, consultados en diciembre de 2026). En TOORN at table el precio depende del número de comensales, los pases y el producto. Envía la fecha y cuántos sois y recibes un presupuesto por escrito en 24 horas.",
-          nl: "Gepubliceerde prijzen in Marbella lopen van ongeveer € 75 tot € 159 per persoon, of € 550 tot € 950 per diner plus boodschappen (vier aanbieders, bekeken in december 2026). Bij TOORN at table hangt de prijs af van het aantal gasten, de gangen en de ingrediënten. Stuur de datum en het aantal personen en je krijgt binnen 24 uur een offerte op papier.",
+          en: "At TOORN at table a private dinner starts at €185 per guest, with all groceries included; the number of guests, the courses and the ingredients set the final price. Across Marbella, published prices run from about €75 to €159 per guest, or €550 to €950 per dinner plus groceries (four providers, checked December 2026). Send the date and party size and you get a written quote within 24 hours.",
+          es: "En TOORN at table una cena privada empieza en 185 € por persona, con toda la compra incluida; el número de comensales, los pases y el producto fijan el precio final. En el resto de Marbella, los precios publicados van de unos 75 € a 159 € por persona, o de 550 € a 950 € por cena más la compra (cuatro proveedores, consultados en diciembre de 2026). Envía la fecha y cuántos sois y recibes un presupuesto por escrito en 24 horas.",
+          nl: "Bij TOORN at table begint een privédiner bij € 185 per persoon, inclusief alle boodschappen; het aantal gasten, de gangen en de ingrediënten bepalen de uiteindelijke prijs. Elders in Marbella lopen gepubliceerde prijzen van ongeveer € 75 tot € 159 per persoon, of € 550 tot € 950 per diner plus boodschappen (vier aanbieders, bekeken in december 2026). Stuur de datum en het aantal personen en je krijgt binnen 24 uur een offerte op papier.",
         },
       },
       {
@@ -232,9 +232,9 @@ export const areas: AreaContent[] = [
           nl: "Wat kost een privéchef in Estepona?",
         },
         a: {
-          en: "Every menu is bespoke, so there is no fixed rate. The price follows the number of guests, the courses and the ingredients. Share your date and group size through the contact form and a personal quote arrives within 24 hours.",
-          es: "Cada menú es a medida, así que no hay tarifa fija. El precio depende del número de comensales, los pases y el producto. Comparte tu fecha y el tamaño del grupo por el formulario de contacto y recibirás un presupuesto personal en 24 horas.",
-          nl: "Elk menu is maatwerk, dus er is geen vast tarief. De prijs volgt uit het aantal gasten, de gangen en de ingrediënten. Deel je datum en groepsgrootte via het contactformulier en je ontvangt binnen 24 uur een persoonlijke offerte.",
+          en: "A private dinner with me starts at €185 per guest, groceries included. The final price follows the number of guests, the courses and the ingredients. Share your date and group size through the contact form and a personal quote arrives within 24 hours.",
+          es: "Una cena privada conmigo empieza en 185 € por persona, compra incluida. El precio final depende del número de comensales, los pases y el producto. Comparte tu fecha y el tamaño del grupo por el formulario de contacto y recibirás un presupuesto personal en 24 horas.",
+          nl: "Een privédiner bij mij begint bij € 185 per persoon, inclusief boodschappen. De uiteindelijke prijs volgt uit het aantal gasten, de gangen en de ingrediënten. Deel je datum en groepsgrootte via het contactformulier en je ontvangt binnen 24 uur een persoonlijke offerte.",
         },
       },
       {
@@ -321,9 +321,9 @@ export const areas: AreaContent[] = [
           nl: "Wat kost een privéchef in Sotogrande?",
         },
         a: {
-          en: "There is no fixed price list. Every quote is personal and depends on guests, courses and ingredients. Send your date and party size through the contact form; you get a clear quote within 24 hours.",
-          es: "No hay tarifa fija. Cada presupuesto es personal y depende de los comensales, los pases y el producto. Envía tu fecha y número de personas por el formulario; recibes un presupuesto claro en 24 horas.",
-          nl: "Er is geen vaste prijslijst. Elke offerte is persoonlijk en hangt af van gasten, gangen en ingrediënten. Stuur je datum en aantal personen via het formulier; je krijgt binnen 24 uur een heldere offerte.",
+          en: "A private dinner with me starts at €185 per guest, groceries included. Every quote is personal and depends on guests, courses and ingredients. Send your date and party size through the contact form; you get a clear quote within 24 hours.",
+          es: "Una cena privada conmigo empieza en 185 € por persona, compra incluida. Cada presupuesto es personal y depende de los comensales, los pases y el producto. Envía tu fecha y número de personas por el formulario; recibes un presupuesto claro en 24 horas.",
+          nl: "Een privédiner bij mij begint bij € 185 per persoon, inclusief boodschappen. Elke offerte is persoonlijk en hangt af van gasten, gangen en ingrediënten. Stuur je datum en aantal personen via het formulier; je krijgt binnen 24 uur een heldere offerte.",
         },
       },
       {
@@ -410,9 +410,9 @@ export const areas: AreaContent[] = [
           nl: "Wat kost een privéchef in Benahavís?",
         },
         a: {
-          en: "Bespoke only, so no fixed menu card and no fixed price. Guests, courses and ingredients set the quote. Use the contact form with your date and group size; the personal quote follows within 24 hours.",
-          es: "Solo a medida, así que sin carta fija y sin precio fijo. Los comensales, los pases y el producto definen el presupuesto. Usa el formulario con tu fecha y tamaño de grupo; el presupuesto personal llega en 24 horas.",
-          nl: "Alleen maatwerk, dus geen vaste kaart en geen vaste prijs. Gasten, gangen en ingrediënten bepalen de offerte. Gebruik het contactformulier met je datum en groepsgrootte; de persoonlijke offerte volgt binnen 24 uur.",
+          en: "Bespoke only, so no fixed menu card. A private dinner with me starts at €185 per guest, groceries included. Guests, courses and ingredients set the quote. Use the contact form with your date and group size; the personal quote follows within 24 hours.",
+          es: "Solo a medida, así que sin carta fija. Una cena privada conmigo empieza en 185 € por persona, compra incluida. Los comensales, los pases y el producto definen el presupuesto. Usa el formulario con tu fecha y tamaño de grupo; el presupuesto personal llega en 24 horas.",
+          nl: "Alleen maatwerk, dus geen vaste kaart. Een privédiner bij mij begint bij € 185 per persoon, inclusief boodschappen. Gasten, gangen en ingrediënten bepalen de offerte. Gebruik het contactformulier met je datum en groepsgrootte; de persoonlijke offerte volgt binnen 24 uur.",
         },
       },
       {
@@ -499,9 +499,9 @@ export const areas: AreaContent[] = [
           nl: "Wat kost een privéchef in Málaga?",
         },
         a: {
-          en: "No fixed prices: every menu is built for your table, so every quote is personal. Number of guests, number of courses and the ingredients determine the price. Send your date through the contact form and you hear back within 24 hours.",
-          es: "Sin precios fijos: cada menú se construye para tu mesa, así que cada presupuesto es personal. El número de comensales, los pases y el producto determinan el precio. Envía tu fecha por el formulario y tendrás respuesta en 24 horas.",
-          nl: "Geen vaste prijzen: elk menu wordt voor jouw tafel gebouwd, dus elke offerte is persoonlijk. Het aantal gasten, het aantal gangen en de ingrediënten bepalen de prijs. Stuur je datum via het formulier en je hoort binnen 24 uur terug.",
+          en: "A private dinner with me starts at €185 per guest, groceries included. Every menu is built for your table: number of guests, number of courses and the ingredients determine the final price. Send your date through the contact form and you hear back within 24 hours.",
+          es: "Una cena privada conmigo empieza en 185 € por persona, compra incluida. Cada menú se construye para tu mesa: el número de comensales, los pases y el producto determinan el precio final. Envía tu fecha por el formulario y tendrás respuesta en 24 horas.",
+          nl: "Een privédiner bij mij begint bij € 185 per persoon, inclusief boodschappen. Elk menu wordt voor jouw tafel gebouwd: het aantal gasten, het aantal gangen en de ingrediënten bepalen de uiteindelijke prijs. Stuur je datum via het formulier en je hoort binnen 24 uur terug.",
         },
       },
       {

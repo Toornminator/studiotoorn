@@ -51,7 +51,7 @@ export async function Contact() {
           <BookingForm />
         </div>
 
-        <div className="mt-16 grid grid-cols-1 gap-6 border-t border-ink/15 pt-10 font-mono text-[11px] uppercase tracking-[0.22em] text-ink/70 sm:grid-cols-3">
+        <div className="mt-16 grid grid-cols-1 gap-6 border-t border-ink/15 pt-10 font-mono text-[11px] uppercase tracking-[0.22em] text-ink/70 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <p className="text-ink/70">{t.contact.directEyebrow}</p>
             <a
@@ -60,6 +60,16 @@ export async function Contact() {
               style={{ fontFamily: "var(--font-serif), serif", fontSize: 16, fontStyle: "italic" }}
             >
               info@studiotoorn.com
+            </a>
+          </div>
+          <div>
+            <p className="text-ink/70">{t.contact.directPhone}</p>
+            <a
+              href="tel:+34607143631"
+              className="mt-1 block normal-case tracking-normal text-ink hover:text-tattoo-red"
+              style={{ fontFamily: "var(--font-serif), serif", fontSize: 16, fontStyle: "italic" }}
+            >
+              {t.footer.contactPhone}
             </a>
           </div>
           <div>

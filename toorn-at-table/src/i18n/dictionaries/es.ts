@@ -63,7 +63,7 @@ export const es: Dictionary = {
     eyebrow: "Servicios · Qué puedes reservar",
     title: "Cuatro maneras de sentarte a la mesa.",
     intro:
-      "Sin tarifas fijas. Todo a medida. Aquí va la forma; el contenido lo vemos juntos.",
+      "Cenas privadas desde 185 € por persona, compra incluida. Todo a medida. Aquí va la forma; el contenido lo vemos juntos.",
     cards: {
       privateDinner: {
         eyebrow: "En tu mesa",
@@ -242,6 +242,7 @@ export const es: Dictionary = {
     intro:
       "Una cena privada en casa. Una semana en villa. Un cumpleaños. Cualquier otra cosa. Todo cabe, mientras la mesa importe. Cuanto más me cuentes, más afinada será la primera propuesta.",
     directEyebrow: "Directo",
+    directPhone: "Teléfono",
     directWhatsApp: "WhatsApp",
     directBase: "Base",
     baseValue: "Costa del Sol, España",
@@ -278,7 +279,7 @@ export const es: Dictionary = {
         guestsRange: "Pon un número entre 1 y 200.",
         dateInvalid: "Esa fecha no es válida.",
         backendDown:
-          "El envío automático ha fallado. Escríbeme a info@studiotoorn.com o por WhatsApp al +31 6 14 41 21 02.",
+          "El envío automático ha fallado. Escríbeme a info@studiotoorn.com o llámame al +34 607 143 631.",
       },
       success:
         "Gracias. Tu consulta ha llegado. Te respondo en 24 horas. Mira tu bandeja de entrada para la confirmación.",
@@ -314,7 +315,7 @@ export const es: Dictionary = {
     brandLine1: "Chef privado",
     brandLine2: "Costa del Sol",
     contactEmail: "info@studiotoorn.com",
-    contactPhone: "+31 6 14 41 21 02",
+    contactPhone: "+34 607 143 631",
     sitemapKookboek: "Recetario",
     sitemapEvents: "Eventos",
     sitemapContact: "Contacto",
@@ -421,7 +422,7 @@ export const es: Dictionary = {
     items: [
       {
         q: "¿Cuánto cuesta?",
-        a: "Todo es a medida, así que no hay lista de precios fija. Cuéntame la forma de tu velada y te envío una primera propuesta, con precio, en un día. Después, sin sorpresas.",
+        a: "Una cena privada empieza en 185 € por persona, y la compra siempre está incluida. Todo es a medida, así que los pases y el producto fijan la cifra final. Cuéntame la forma de tu velada y te envío una primera propuesta, con precio, en un día. Después, sin sorpresas.",
       },
       {
         q: "¿Dónde cocinas?",
@@ -641,7 +642,7 @@ export const es: Dictionary = {
       {
         heading: "Quién está detrás de este sitio",
         body: [
-          "TOORN at table lo lleva Nick Toorn, trabajando como chef privado desde la Costa del Sol, España. Para cualquier consulta o solicitud de privacidad escríbeme a info@studiotoorn.com o por WhatsApp al +31 6 14412102.",
+          "TOORN at table lo lleva Nick Toorn, trabajando como chef privado desde la Costa del Sol, España. Para cualquier consulta o solicitud de privacidad escríbeme a info@studiotoorn.com o llama al +34 607 143 631.",
           "Soy el responsable del tratamiento de todo lo descrito a continuación.",
         ],
       },
@@ -692,7 +693,7 @@ export const es: Dictionary = {
       },
     ],
     contactNote:
-      "¿Preguntas sobre algo de arriba? Escribe a info@studiotoorn.com o manda un mensaje al +31 6 14412102.",
+      "¿Preguntas sobre algo de arriba? Escribe a info@studiotoorn.com o llama al +34 607 143 631.",
   },
   terms: {
     eyebrow: "Términos",
@@ -704,7 +705,7 @@ export const es: Dictionary = {
       {
         heading: "El servicio",
         body: [
-          "Soy Nick Toorn, chef privado en la Costa del Sol. Cocino cenas privadas en tu casa o villa, semanas más largas en residencia, workshops pequeños, y las cenas de inscripción abierta que organizo yo mismo. Todo a medida. No hay menú fijo ni lista de precios fija.",
+          "Soy Nick Toorn, chef privado en la Costa del Sol. Cocino cenas privadas en tu casa o villa, semanas más largas en residencia, workshops pequeños, y las cenas de inscripción abierta que organizo yo mismo. Todo a medida. No hay menú fijo. Una cena privada empieza en 185 € por persona, compra incluida; la propuesta por escrito indica el precio exacto.",
         ],
       },
       {
@@ -756,6 +757,6 @@ export const es: Dictionary = {
       },
     ],
     contactNote:
-      "¿Algo aquí que necesite más claridad? Escribe a info@studiotoorn.com o manda un mensaje al +31 6 14412102 y lo explico.",
+      "¿Algo aquí que necesite más claridad? Escribe a info@studiotoorn.com o llama al +34 607 143 631 y lo explico.",
   },
 };
