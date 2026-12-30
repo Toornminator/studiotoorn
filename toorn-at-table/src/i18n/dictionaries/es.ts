@@ -635,7 +635,7 @@ export const es: Dictionary = {
   privacy: {
     eyebrow: "Política de privacidad",
     title: "Lo que sabemos de ti, y lo que no.",
-    lastUpdated: "Última actualización: 25 de mayo de 2026",
+    lastUpdated: "Última actualización: 30 de diciembre de 2026",
     intro:
       "Versión corta: usamos este sitio para hablar con gente que quizá quiera una cena privada. No vendemos datos. No los compartimos con anunciantes. Usamos lo mínimo que necesitamos para responderte y para saber cuántos visitantes encuentran el sitio. Versión larga abajo.",
     sections: [
@@ -643,7 +643,7 @@ export const es: Dictionary = {
         heading: "Quién está detrás de este sitio",
         body: [
           "TOORN at table lo lleva Nick Toorn, trabajando como chef privado desde la Costa del Sol, España. Para cualquier consulta o solicitud de privacidad escríbeme a info@studiotoorn.com o llama al +34 607 143 631.",
-          "Soy el responsable del tratamiento de todo lo descrito a continuación.",
+          "El responsable del tratamiento de todo lo descrito a continuación es mi empresa, Content Angels Agency SL, NIF B75910182, Calle Sonsoles 16, 29631 Benalmádena, Málaga, España. Tu mensaje me sigue llegando a mí personalmente.",
         ],
       },
       {

@@ -633,7 +633,7 @@ export const nl: Dictionary = {
   privacy: {
     eyebrow: "Privacyverklaring",
     title: "Wat we van je weten, en wat niet.",
-    lastUpdated: "Laatst bijgewerkt: 25 mei 2026",
+    lastUpdated: "Laatst bijgewerkt: 30 december 2026",
     intro:
       "Korte versie: we gebruiken deze site om te praten met mensen die misschien een private dinner willen. We verkopen geen data. We delen niks met adverteerders. We gebruiken het minimum dat we nodig hebben om je terug te schrijven en om te zien hoeveel bezoekers de site vinden. Lange versie hieronder.",
     sections: [
@@ -641,7 +641,7 @@ export const nl: Dictionary = {
         heading: "Wie achter deze site zit",
         body: [
           "TOORN at table wordt gerund door Nick Toorn, werkzaam als private chef vanaf de Costa del Sol, Spanje. Voor elke privacyvraag of -verzoek kun je me bereiken op info@studiotoorn.com of telefonisch op +34 607 143 631.",
-          "Ik ben de verwerkingsverantwoordelijke voor alles wat hieronder staat.",
+          "De verwerkingsverantwoordelijke voor alles wat hieronder staat is mijn bedrijf, Content Angels Agency SL, NIF B75910182, Calle Sonsoles 16, 29631 Benalmádena, Málaga, Spanje. Je bericht komt nog steeds bij mij persoonlijk binnen.",
         ],
       },
       {
