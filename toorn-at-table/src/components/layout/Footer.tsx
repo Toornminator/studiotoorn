@@ -123,7 +123,7 @@ export async function Footer() {
         </div>
 
         <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-cream/15 pt-6 font-mono text-[10px] uppercase tracking-[0.22em] text-cream/70 md:flex-row md:items-center">
-          <p>© {year} TOORN at table · {t.footer.copyright}</p>
+          <p>© {year} TOORN at table · Content Angels Agency SL · NIF B75910182 · {t.footer.copyright}</p>
           <ul className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <li>
               <Link

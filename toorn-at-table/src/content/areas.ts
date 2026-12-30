@@ -107,9 +107,9 @@ export const areas: AreaContent[] = [
           nl: "Wat is inbegrepen bij een privédiner?",
         },
         a: {
-          en: "Everything around the food: the menu design, the morning shopping, cooking in your kitchen, serving course by course, and the full clean-up. You provide the kitchen and the guests. You wake up to a clean kitchen.",
-          es: "Todo lo que rodea a la comida: el diseño del menú, la compra de la mañana, cocinar en tu cocina, servir pase a pase y la limpieza completa. Tú pones la cocina y los invitados. Despiertas con la cocina limpia.",
-          nl: "Alles rond het eten: het menu-ontwerp, de boodschappen die ochtend, het koken in jouw keuken, het uitserveren gang voor gang en de volledige afwas. Jij zorgt voor de keuken en de gasten. Je wordt wakker met een schone keuken.",
+          en: "Everything around the food: the menu design, the morning shopping, cooking in your kitchen, serving course by course, and the full clean-up. You provide the kitchen, the tableware, the drinks and the guests. You wake up to a clean kitchen.",
+          es: "Todo lo que rodea a la comida: el diseño del menú, la compra de la mañana, cocinar en tu cocina, servir pase a pase y la limpieza completa. Tú pones la cocina, la vajilla, las bebidas y los invitados. Despiertas con la cocina limpia.",
+          nl: "Alles rond het eten: het menu-ontwerp, de boodschappen die ochtend, het koken in jouw keuken, het uitserveren gang voor gang en de volledige afwas. Jij zorgt voor de keuken, het servies, de drank en de gasten. Je wordt wakker met een schone keuken.",
         },
       },
       {

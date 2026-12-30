@@ -76,9 +76,9 @@ export const practical: { label: LocalisedString; value: LocalisedString }[] = [
   {
     label: tr("Included", "Incluido", "Inbegrepen"),
     value: tr(
-      "Menu design, all the groceries, bought that morning, cooking in your kitchen, serving course by course and the full clean-up.",
-      "Diseño del menú, toda la compra, hecha esa misma mañana, cocinar en tu cocina, servir pase a pase y la limpieza completa.",
-      "Menu-ontwerp, alle boodschappen, die ochtend gehaald, koken in jouw keuken, uitserveren gang voor gang en de volledige schoonmaak.",
+      "Menu design, all the groceries, bought that morning, cooking in your kitchen, serving course by course and the full clean-up. Drinks and tableware are not included.",
+      "Diseño del menú, toda la compra, hecha esa misma mañana, cocinar en tu cocina, servir pase a pase y la limpieza completa. Las bebidas y la vajilla no están incluidas.",
+      "Menu-ontwerp, alle boodschappen, die ochtend gehaald, koken in jouw keuken, uitserveren gang voor gang en de volledige schoonmaak. Drank en servies zijn niet inbegrepen.",
     ),
   },
   {

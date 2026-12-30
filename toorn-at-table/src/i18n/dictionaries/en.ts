@@ -436,7 +436,7 @@ export const en: Dictionary = {
       },
       {
         q: "Deposit and payment?",
-        a: "Thirty percent on confirmation, the rest within a week of the dinner. Bank transfer or card. Proper receipts from a Spanish autónomo number.",
+        a: "Thirty percent on confirmation, the rest within a week of the dinner. Bank transfer or card. You get a proper invoice from my Spanish company, Content Angels Agency SL.",
       },
       {
         q: "What if plans change?",
@@ -692,14 +692,14 @@ export const en: Dictionary = {
   terms: {
     eyebrow: "Terms",
     title: "How a booking works, in plain words.",
-    lastUpdated: "Last updated: 25 May 2026",
+    lastUpdated: "Last updated: 30 December 2026",
     intro:
       "These are the working rules between you and me when you book a dinner, a villa week, a workshop, or seats at one of my own events. They're written so you can read them once and know where you stand.",
     sections: [
       {
         heading: "The service",
         body: [
-          "I'm Nick Toorn, working as a private chef from the Costa del Sol. I cook private dinners at your home or villa, longer in-residence weeks, small workshops, and the open-booking dinners I host myself. Everything is bespoke. There is no fixed menu. A private dinner starts at €185 per guest, groceries and VAT included; the written proposal states the exact price.",
+          "I'm Nick Toorn, working as a private chef from the Costa del Sol. I cook private dinners at your home or villa, longer in-residence weeks, small workshops, and the open-booking dinners I host myself. Everything is bespoke. There is no fixed menu. A private dinner starts at €185 per guest, groceries and VAT included, drinks and tableware not included; the written proposal states the exact price.",
         ],
       },
       {
@@ -713,7 +713,7 @@ export const en: Dictionary = {
         heading: "Payment",
         body: [
           "Standard split: 30% deposit on confirmation, the remainder within seven days of the dinner. For weeks at a villa or larger formats we agree the schedule together up front.",
-          "Payments are by bank transfer or, on request, by card. Receipts are issued from a Spanish autonomo number.",
+          "Payments are by bank transfer or, on request, by card. Invoices are issued by my Spanish company, Content Angels Agency SL (NIF B75910182, Benalmádena, Málaga).",
         ],
       },
       {

@@ -442,7 +442,7 @@ export const es: Dictionary = {
       },
       {
         q: "¿Señal y pago?",
-        a: "Treinta por ciento al confirmar, el resto en la semana posterior a la cena. Transferencia o tarjeta. Recibos en regla con número de autónomo español.",
+        a: "Treinta por ciento al confirmar, el resto en la semana posterior a la cena. Transferencia o tarjeta. Recibes una factura en regla de mi empresa española, Content Angels Agency SL.",
       },
       {
         q: "¿Y si cambian los planes?",
@@ -698,14 +698,14 @@ export const es: Dictionary = {
   terms: {
     eyebrow: "Términos",
     title: "Cómo funciona una reserva, en palabras claras.",
-    lastUpdated: "Última actualización: 25 de mayo de 2026",
+    lastUpdated: "Última actualización: 30 de diciembre de 2026",
     intro:
       "Estas son las reglas de trabajo entre tú y yo cuando reservas una cena, una semana en villa, un workshop, o plazas en uno de mis eventos. Están escritas para que las leas una vez y sepas a qué atenerte.",
     sections: [
       {
         heading: "El servicio",
         body: [
-          "Soy Nick Toorn, chef privado en la Costa del Sol. Cocino cenas privadas en tu casa o villa, semanas más largas en residencia, workshops pequeños, y las cenas de inscripción abierta que organizo yo mismo. Todo a medida. No hay menú fijo. Una cena privada empieza en 185 € por persona, compra e IVA incluidos; la propuesta por escrito indica el precio exacto.",
+          "Soy Nick Toorn, chef privado en la Costa del Sol. Cocino cenas privadas en tu casa o villa, semanas más largas en residencia, workshops pequeños, y las cenas de inscripción abierta que organizo yo mismo. Todo a medida. No hay menú fijo. Una cena privada empieza en 185 € por persona, compra e IVA incluidos, bebidas y vajilla no incluidas; la propuesta por escrito indica el precio exacto.",
         ],
       },
       {
@@ -719,7 +719,7 @@ export const es: Dictionary = {
         heading: "Pago",
         body: [
           "Reparto estándar: 30% de señal al confirmar, el resto dentro de los siete días posteriores a la cena. Para semanas en villa o formatos mayores acordamos el calendario juntos al inicio.",
-          "Los pagos van por transferencia bancaria o, bajo petición, con tarjeta. Las facturas se emiten desde un número de autónomo español.",
+          "Los pagos van por transferencia bancaria o, bajo petición, con tarjeta. Las facturas las emite mi empresa española, Content Angels Agency SL (NIF B75910182, Benalmádena, Málaga).",
         ],
       },
       {

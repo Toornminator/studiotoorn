@@ -440,7 +440,7 @@ export const nl: Dictionary = {
       },
       {
         q: "Aanbetaling en betaling?",
-        a: "Dertig procent bij bevestiging, de rest binnen een week na het diner. Bankoverschrijving of kaart. Nette bonnen vanuit een Spaans autónomo-nummer.",
+        a: "Dertig procent bij bevestiging, de rest binnen een week na het diner. Bankoverschrijving of kaart. Je krijgt een nette factuur van mijn Spaanse bedrijf, Content Angels Agency SL.",
       },
       {
         q: "En als plannen veranderen?",
@@ -696,14 +696,14 @@ export const nl: Dictionary = {
   terms: {
     eyebrow: "Voorwaarden",
     title: "Hoe een boeking werkt, in gewone taal.",
-    lastUpdated: "Laatst bijgewerkt: 25 mei 2026",
+    lastUpdated: "Laatst bijgewerkt: 30 december 2026",
     intro:
       "Dit zijn de werkafspraken tussen jou en mij als je een dinner, een villa-week, een workshop, of plekken bij een van mijn eigen events boekt. Eén keer doorlezen en je weet waar je staat.",
     sections: [
       {
         heading: "De dienst",
         body: [
-          "Ik ben Nick Toorn, werkzaam als private chef vanaf de Costa del Sol. Ik kook private dinners bij jou thuis of in een villa, langere weken op locatie, kleine workshops, en de open-inschrijving events die ik zelf organiseer. Alles is op maat. Er is geen vast menu. Een privédiner begint bij € 185 per persoon, inclusief boodschappen en btw; in het schriftelijke voorstel staat de exacte prijs.",
+          "Ik ben Nick Toorn, werkzaam als private chef vanaf de Costa del Sol. Ik kook private dinners bij jou thuis of in een villa, langere weken op locatie, kleine workshops, en de open-inschrijving events die ik zelf organiseer. Alles is op maat. Er is geen vast menu. Een privédiner begint bij € 185 per persoon, inclusief boodschappen en btw, exclusief drank en servies; in het schriftelijke voorstel staat de exacte prijs.",
         ],
       },
       {
@@ -717,7 +717,7 @@ export const nl: Dictionary = {
         heading: "Betaling",
         body: [
           "Standaard verdeling: 30% aanbetaling bij bevestiging, de rest binnen zeven dagen na het dinner. Voor villa-weken of grotere formats spreken we het schema vooraf samen af.",
-          "Betalingen per bankoverschrijving of, op verzoek, per kaart. Facturen worden uitgereikt vanuit een Spaans autonomo-nummer.",
+          "Betalingen per bankoverschrijving of, op verzoek, per kaart. Facturen komen van mijn Spaanse bedrijf, Content Angels Agency SL (NIF B75910182, Benalmádena, Málaga).",
         ],
       },
       {
