@@ -252,7 +252,7 @@ export function Hero() {
         />
 
         <p
-          style={{ animationDelay: "calc(var(--intro) + 0.8s)" }}
+          style={{ animationDelay: "calc(var(--intro) + 0.2s)" }}
           className="hero-rise mt-8 font-mono text-[11px] uppercase tracking-[0.12em] text-ink/80 sm:mt-10 sm:text-xs sm:tracking-[0.28em]"
         >
           {t.hero.establishedLine}
@@ -263,7 +263,7 @@ export function Hero() {
           style={{
             fontSize: "clamp(18px, 2.2vw, 22px)",
             lineHeight: 1.45,
-            animationDelay: "calc(var(--intro) + 1s)",
+            animationDelay: "calc(var(--intro) + 0.25s)",
           }}
         >
           {t.hero.tagline}
@@ -271,7 +271,7 @@ export function Hero() {
 
         {/* The two things a visitor comes for: a date, or the price. */}
         <div
-          style={{ animationDelay: "calc(var(--intro) + 0.9s)" }}
+          style={{ animationDelay: "calc(var(--intro) + 0.35s)" }}
           className="hero-rise relative z-20 mt-8 flex flex-col items-center gap-x-8 gap-y-3 sm:flex-row"
         >
           <Link

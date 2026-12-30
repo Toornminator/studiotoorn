@@ -163,7 +163,7 @@ export default async function AreaPage({ params }: Params) {
       {isMarbella && <MarbellaGuide locale={locale} />}
 
       {/* Voice paragraphs with the area texture */}
-      <section className="mx-auto w-full max-w-5xl px-5 pb-16 md:px-12 md:pb-24">
+      <section className="lazy-layout mx-auto w-full max-w-5xl px-5 pb-16 md:px-12 md:pb-24">
         <div className="max-w-2xl space-y-6">
           {area.body.map((paragraph) => (
             <Reveal as="p" key={paragraph.slice(0, 32)} className="font-serif text-ink/80">
@@ -176,7 +176,7 @@ export default async function AreaPage({ params }: Params) {
       </section>
 
       {/* How the night runs — numbered, extractable, reused copy */}
-      <section className="mx-auto w-full max-w-5xl px-5 pb-16 md:px-12 md:pb-24">
+      <section className="lazy-layout mx-auto w-full max-w-5xl px-5 pb-16 md:px-12 md:pb-24">
         <header className="border-t border-ink/15 pt-12 md:pt-16">
           <h2 className="font-display text-ink" style={{ fontSize: "clamp(28px, 3.6vw, 46px)", lineHeight: 1.02 }}>
             {t.theEvening.flowHeading}
@@ -216,7 +216,7 @@ export default async function AreaPage({ params }: Params) {
       <Practical locale={locale} linkToPrices={!isMarbella} />
 
       {/* Area FAQs — same accordion language as the home FAQ */}
-      <section className="mx-auto w-full max-w-4xl px-5 pb-16 md:px-12 md:pb-24">
+      <section className="lazy-layout mx-auto w-full max-w-4xl px-5 pb-16 md:px-12 md:pb-24">
         <header className="border-t border-ink/15 pt-12 md:pt-16">
           <h2 className="font-display text-ink" style={{ fontSize: "clamp(28px, 3.6vw, 46px)", lineHeight: 1.02 }}>
             {t.areas.faqTitle}
@@ -254,7 +254,7 @@ export default async function AreaPage({ params }: Params) {
       </section>
 
       {/* CTA */}
-      <section className="mx-auto w-full max-w-4xl px-5 pb-20 text-center md:px-12 md:pb-28">
+      <section className="lazy-layout mx-auto w-full max-w-4xl px-5 pb-20 text-center md:px-12 md:pb-28">
         <Reveal className="flex flex-col items-center gap-4 border-t border-ink/15 pt-14 md:pt-20">
           <p className="font-mono text-[10px] uppercase tracking-[0.32em] text-ink/70">
             {t.closing.ctaIntro}
@@ -284,7 +284,7 @@ export default async function AreaPage({ params }: Params) {
       </section>
 
       {/* Cross-links to the other area pages */}
-      <section className="mx-auto w-full max-w-5xl px-5 pb-28 md:px-12 md:pb-36">
+      <section className="lazy-layout mx-auto w-full max-w-5xl px-5 pb-28 md:px-12 md:pb-36">
         <div className="flex flex-wrap items-baseline gap-x-5 gap-y-1 border-t border-ink/15 pt-8 font-mono text-[12px] uppercase tracking-[0.24em] text-ink/70">
           <span>{t.areas.otherAreas}</span>
           {otherAreas.map((a) => (

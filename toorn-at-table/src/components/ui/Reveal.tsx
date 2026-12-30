@@ -1,12 +1,13 @@
-"use client";
-
-import { motion, type Variants } from "framer-motion";
+import type { CSSProperties, JSX, ReactNode } from "react";
 
 /**
- * Generic block reveal — fades + slides up when the element scrolls into
- * view. Used for paragraphs, meta strips, anything that doesn't need
- * per-word animation.
+ * Scroll reveals, drawn in CSS (globals.css, "Scroll reveals") and switched
+ * on by the one observer in RevealObserver. No "use client" on purpose: the
+ * home page has well over a hundred of these, and as motion components each
+ * one had to be hydrated separately, which kept a phone's main thread busy.
  */
+
+/** Block reveal: fades and slides up when it scrolls into view. */
 export function Reveal({
   children,
   delay = 0,
@@ -15,48 +16,34 @@ export function Reveal({
   className,
   as: As = "div",
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
   delay?: number;
   y?: number;
   duration?: number;
   className?: string;
-  as?: keyof React.JSX.IntrinsicElements;
+  as?: keyof JSX.IntrinsicElements;
 }) {
-  const MotionAs = motion[As as keyof typeof motion] as typeof motion.div;
+  const Tag = As as "div";
+  const style: Record<string, string> = {};
+  if (delay) style["--reveal-delay"] = `${delay}s`;
+  if (y !== 28) style["--reveal-y"] = `${y}px`;
+  if (duration !== 0.9) style["--reveal-duration"] = `${duration}s`;
   return (
-    <MotionAs
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-12% 0px" }}
-      transition={{ duration, delay, ease: [0.16, 1, 0.3, 1] }}
-      className={className}
-    >
+    <Tag data-reveal="" className={className} style={style as CSSProperties}>
       {children}
-    </MotionAs>
+    </Tag>
   );
 }
 
-const lineVariants: Variants = {
-  hidden: { y: "105%" },
-  visible: (i: number) => ({
-    y: "0%",
-    transition: {
-      duration: 0.95,
-      delay: 0.08 * i,
-      ease: [0.16, 1, 0.3, 1],
-    },
-  }),
-};
-
 /**
- * Word-by-word reveal — splits the string into words, each word slides up
- * from below a clip line. Best for big display headlines. Extra padding-
- * bottom on the wrapper to keep italic descenders from being clipped.
+ * Word-by-word reveal: each word slides up from below a clip line. Best for
+ * big display headlines. The extra bottom padding keeps italic descenders
+ * from being clipped.
  */
 export function RevealWords({
   text,
   className,
-  as: As = "span",
+  as: Tag = "span",
   delayStart = 0,
 }: {
   text: string;
@@ -65,31 +52,21 @@ export function RevealWords({
   delayStart?: number;
 }) {
   const words = text.split(/\s+/);
-
-  const Tag = motion[As] as typeof motion.span;
   return (
-    <Tag
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, margin: "-10% 0px" }}
-      transition={{ staggerChildren: 0.06, delayChildren: delayStart }}
-      className={className}
-    >
+    <Tag data-reveal-words="" className={className}>
       {words.map((w, i) => (
         <span
           key={i}
           className="inline-flex overflow-hidden align-baseline"
           style={{ paddingBottom: "0.16em", marginBottom: "-0.16em" }}
         >
-          <motion.span
-            custom={i}
-            variants={lineVariants}
-            className="inline-block"
-            style={{ whiteSpace: "pre" }}
+          <span
+            className="inline-block whitespace-pre"
+            style={{ transitionDelay: `${(delayStart + i * 0.08).toFixed(2)}s` }}
           >
             {w}
-            {i < words.length - 1 ? " " : ""}
-          </motion.span>
+            {i < words.length - 1 ? " " : ""}
+          </span>
         </span>
       ))}
     </Tag>

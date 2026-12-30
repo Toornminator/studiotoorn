@@ -12,7 +12,7 @@ export async function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer id="footer" data-nav-dark className="relative w-full bg-ink text-cream">
+    <footer id="footer" data-nav-dark className="lazy-layout relative w-full bg-ink text-cream">
       <div className="mx-auto w-full max-w-6xl px-5 pb-14 pt-20 md:px-12 md:pb-16 md:pt-28">
         <div className="grid grid-cols-1 gap-14 md:grid-cols-12 md:gap-12">
           <div className="md:col-span-7" id="newsletter">
@@ -48,6 +48,7 @@ export async function Footer() {
               alt="TOORN at table"
               width={785}
               height={800}
+              sizes="112px"
               className="mb-8 h-24 w-auto md:h-28"
               style={{
                 filter: "drop-shadow(0 10px 20px rgba(0,0,0,0.45))",

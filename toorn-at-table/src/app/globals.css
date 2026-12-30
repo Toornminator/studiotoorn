@@ -125,6 +125,40 @@ section[id] {
   }
 }
 
+/* Lay a section out only when it comes near the screen. With four typefaces
+   on long pages, text layout was the biggest cost of a first visit on a
+   slow phone. Only for sections without scroll-linked motion after them:
+   their height is an estimate until they have been rendered once. */
+.lazy-layout {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+
+/* Scroll reveals (components/ui/Reveal). `data-in` is set by
+   RevealObserver. Only hidden when scripts run (`js` is set in <head>), so
+   the text is never invisible without them. */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal] {
+    opacity: 0;
+    transform: translateY(var(--reveal-y, 28px));
+    transition-property: opacity, transform;
+    transition-duration: var(--reveal-duration, 0.9s);
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+    transition-delay: var(--reveal-delay, 0s);
+  }
+  .js [data-reveal][data-in] {
+    opacity: 1;
+    transform: none;
+  }
+  .js [data-reveal-words] > span > span {
+    transform: translateY(125%);
+    transition: transform 0.95s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .js [data-reveal-words][data-in] > span > span {
+    transform: none;
+  }
+}
+
 /* Preloader curtain + hero intro, in CSS so neither waits for hydration
    (on a slow phone that alone can take seconds, which used to keep the
    curtain down and the hero invisible). `--intro` is when the hero starts

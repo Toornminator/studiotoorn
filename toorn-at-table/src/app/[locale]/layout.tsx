@@ -10,6 +10,7 @@ import { NavBar } from "@/components/layout/NavBar";
 import { PaperBackground } from "@/components/layout/PaperBackground";
 import { Preloader } from "@/components/layout/Preloader";
 import { SmoothScroll } from "@/components/layout/SmoothScroll";
+import { RevealObserver } from "@/components/ui/RevealObserver";
 import { StickerProvider } from "@/components/stickers/StickerProvider";
 import { notFound } from "next/navigation";
 import { LocaleProvider } from "@/i18n/client";
@@ -248,7 +249,7 @@ export default async function RootLayout({
             the hero intro plays without waiting for it. */}
         <script
           dangerouslySetInnerHTML={{
-            __html: "try{if(!/^\\/(es|nl)?\\/?$/.test(location.pathname)||sessionStorage.getItem(\"toorn-preloader-shown\"))document.documentElement.classList.add(\"preloader-skip\")}catch(e){}",
+            __html: "document.documentElement.classList.add(\"js\");try{if(!/^\\/(es|nl)?\\/?$/.test(location.pathname)||sessionStorage.getItem(\"toorn-preloader-shown\"))document.documentElement.classList.add(\"preloader-skip\")}catch(e){}",
           }}
         />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
@@ -303,7 +304,7 @@ export default async function RootLayout({
             keeps the gtag init out of React's render cycle. */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-WMXDMHKFCV"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         <Script id="ga-init" strategy="afterInteractive">
           {`
@@ -329,6 +330,7 @@ export default async function RootLayout({
           <ContactNudge />
           <ServiceWorkerRegistrar />
           <AnalyticsEvents />
+          <RevealObserver />
         </LocaleProvider>
       </body>
     </html>

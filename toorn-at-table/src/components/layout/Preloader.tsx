@@ -243,7 +243,10 @@ function Logo({ reduce }: { reduce: boolean }) {
         alt="TOORN at table"
         width={785}
         height={800}
-        priority
+        sizes="280px"
+        // Lazy, so pages that skip the curtain never download it.
+        loading="lazy"
+        fetchPriority="high"
         className="relative block h-auto w-full"
         style={{
           zIndex: 1,

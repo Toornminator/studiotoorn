@@ -18,7 +18,7 @@ import { getTestimonials } from "@/lib/content/testimonials";
  * on cold, so every answer is there at first paint.
  */
 
-const WRAP = "mx-auto w-full max-w-5xl px-5 pb-16 md:px-12 md:pb-24";
+const WRAP = "lazy-layout mx-auto w-full max-w-5xl px-5 pb-16 md:px-12 md:pb-24";
 const RULE = "border-t border-ink/15 pt-12 md:pt-16";
 const H2 = "max-w-3xl font-display leading-[1.02] text-ink";
 const H2_SIZE = { fontSize: "clamp(28px, 3.6vw, 46px)" };
